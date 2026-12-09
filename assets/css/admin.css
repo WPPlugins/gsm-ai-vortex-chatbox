@@ -1,0 +1,41 @@
+/* plugins settings fields */
+.gsm-vtx-admin-container{margin-top:20px;}
+.gsm-vtx-tab-content{display:none;background:#fff;border:1px solid #ccd0d4;border-top:none;padding:20px}
+.gsm-vtx-tab-content.gsm-active{display:block}
+.gsm-nav-tab-wrapper{margin-bottom:0 !important}
+.gsm-vtx-section-title{font-size:1.2em;border-bottom:1px solid #eee;padding-bottom:10px;margin-bottom:20px;color:#23282d}
+.gsm-vtx-monospace{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace !important;background:#f6f6f6 !important}
+.gsm-vtx-route-selector{min-height:250px;width:100%;border:1px solid #ddd;border-radius:4px;padding:10px}
+.gsm-vtx-footer{margin-top:20px;display:flex;align-items:center;gap:15px}
+.gsm-vtx-badge{background:#1a73e8;color:white;padding:3px 8px;border-radius:12px;font-size:10px;vertical-align:middle;margin-left:5px}
+.gsm-vtx-badge--small{font-size:14px;display:block;font-style:italic;opacity:0.5;margin:6px 0 0;padding:0}
+.gsm-vtx-guide{background:#f0f6fb;border-left:4px solid #1a73e8;padding:15px;margin-top:15px}
+.gsm-vtx-default-box{margin-top:15px;background:#f6f7f7;border:1px solid #dcdcde;padding:10px;border-radius:4px}
+.gsm-vtx-default-box-title{display:block;margin-bottom:5px;font-size:11px;color:#646970;text-transform:uppercase;font-weight:600}
+.gsm-vtx-default-box code{display:block;white-space:pre-wrap;font-size:12px;color:#50575e;background:transparent;padding:0}
+
+body.edit-shop_order #posts-filter .gsm_vtx_assisted.column-gsm_vtx_assisted{font-weight:bold;padding:5px 10px}
+body.edit-shop_order #posts-filter .gsm_vtx_assisted.column-gsm_vtx_assisted .gsm-vtx-assisted--icon{width:50px;height:auto}
+body.edit-shop_order #posts-filter .gsm_vtx_assisted.column-gsm_vtx_assisted .gsm-vtx-assisted--true{display:flex !important;flex-direction:row;background:transparent none;gap:6px;justify-content:center}
+body.edit-shop_order #posts-filter .gsm_vtx_assisted.column-gsm_vtx_assisted .gsm-vtx-assisted--true img.emoji{justify-content:center;margin:auto 0 auto 5px !important}
+body.edit-shop_order #posts-filter .gsm_vtx_assisted.column-gsm_vtx_assisted .gsm-vtx-assisted--true span{display:flex;flex-direction:column;justify-content:center}
+body.edit-shop_order #posts-filter .gsm_vtx_assisted.column-gsm_vtx_assisted .gsm-vtx-assisted--false{text-align:center;display:block}
+
+body.woocommerce-admin-page.woocommerce-embed-page.woocommerce_page_wc-orders .wp-list-table .gsm_vtx_assisted.column-gsm_vtx_assisted{font-weight:bold;padding:5px 10px}
+body.woocommerce-admin-page.woocommerce-embed-page.woocommerce_page_wc-orders .wp-list-table .gsm_vtx_assisted.column-gsm_vtx_assisted .gsm-vtx-assisted--icon{width:50px;height:auto}
+body.woocommerce-admin-page.woocommerce-embed-page.woocommerce_page_wc-orders .wp-list-table .gsm_vtx_assisted.column-gsm_vtx_assisted .gsm-vtx-assisted--true{display:flex !important;flex-direction:row;background:transparent none;gap:6px;justify-content:center}
+body.woocommerce-admin-page.woocommerce-embed-page.woocommerce_page_wc-orders .wp-list-table .gsm_vtx_assisted.column-gsm_vtx_assisted .gsm-vtx-assisted--true img.emoji{justify-content:center;margin:auto 0 auto 5px !important}
+body.woocommerce-admin-page.woocommerce-embed-page.woocommerce_page_wc-orders .wp-list-table .gsm_vtx_assisted.column-gsm_vtx_assisted .gsm-vtx-assisted--true span{display:flex;flex-direction:column;justify-content:center}
+body.woocommerce-admin-page.woocommerce-embed-page.woocommerce_page_wc-orders .wp-list-table .gsm_vtx_assisted.column-gsm_vtx_assisted .gsm-vtx-assisted--false{text-align:center;display:block}
+
+body.edit-shop_order #posts-filter #gsm_vtx_assisted .gsm-vtx-assisted--header-icon,
+body.edit-shop_order #posts-filter tfoot .gsm-vtx-assisted--header-icon{display:inline-block;width:20px;height:auto}
+body.edit-shop_order #posts-filter #gsm_vtx_assisted .gsm-vtx-assisted--flex,
+body.edit-shop_order #posts-filter tfoot .gsm-vtx-assisted--flex{display:flex;flex-direction:row;justify-content:center;gap:6px}
+body.edit-shop_order #posts-filter #gsm_vtx_assisted .gsm-vtx-assisted--flex > *{margin:auto 0}
+
+body.woocommerce-admin-page.woocommerce-embed-page.woocommerce_page_wc-orders .wp-list-table #gsm_vtx_assisted .gsm-vtx-assisted--header-icon,
+body.woocommerce-admin-page.woocommerce-embed-page.woocommerce_page_wc-orders .wp-list-table tfoot .gsm-vtx-assisted--header-icon{display:inline-block;width:20px;height:auto}
+body.woocommerce-admin-page.woocommerce-embed-page.woocommerce_page_wc-orders .wp-list-table #gsm_vtx_assisted .gsm-vtx-assisted--flex,
+body.woocommerce-admin-page.woocommerce-embed-page.woocommerce_page_wc-orders .wp-list-table tfoot .gsm-vtx-assisted--flex{display:flex;flex-direction:row;justify-content:center;gap:6px}
+body.woocommerce-admin-page.woocommerce-embed-page.woocommerce_page_wc-orders .wp-list-table #gsm_vtx_assisted .gsm-vtx-assisted--flex > *{margin:auto 0}

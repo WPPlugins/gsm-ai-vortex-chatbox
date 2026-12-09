@@ -1,0 +1,20 @@
+/* GSM Vortex - the plugin's admin menu item (icon, FAQ / waiting list numbers) and the waiting list mark in the product
+   list. The only stylesheet on every admin page (3.1.55, wp.org review: admin.css / plugin.css only on the plugin's screens). */
+#adminmenu li#toplevel_page_gsm-vertex-ai-settings > a.menu-top.toplevel_page_gsm-vertex-ai-settings{display:flex}
+#adminmenu li#toplevel_page_gsm-vertex-ai-settings > a.menu-top.toplevel_page_gsm-vertex-ai-settings{padding:5px 0}
+#adminmenu li#toplevel_page_gsm-vertex-ai-settings > a.menu-top.toplevel_page_gsm-vertex-ai-settings .wp-menu-image.dashicons-before{display:flex;flex-direction:column;justify-content:justify-content:center}
+#adminmenu li#toplevel_page_gsm-vertex-ai-settings > a.menu-top.toplevel_page_gsm-vertex-ai-settings > div{display:flex;flex-direction:column;justify-content:center;padding:0;margin:0}
+#adminmenu li#toplevel_page_gsm-vertex-ai-settings > a.menu-top.toplevel_page_gsm-vertex-ai-settings > div.wp-menu-image{margin-right:5px;padding:5px;box-size:box-sizing;width:30px}
+#adminmenu li#toplevel_page_gsm-vertex-ai-settings > a.menu-top.toplevel_page_gsm-vertex-ai-settings .wp-menu-image.dashicons-before img{display:block;width:100%;height:auto;max-width:40px !important;margin:0 0 0 auto;padding:0;opacity:1}
+/* 3.1.28: FAQ count in the admin menu - the Vortex logo orange, forced (some admin themes / plugins flatten WP's bubble) */
+#adminmenu .gsm-vtx-menu-count{display:inline-block !important;box-sizing:border-box !important;min-width:18px !important;height:18px !important;margin:1px 0 -1px 4px !important;padding:0 5px !important;border-radius:9px !important;background:#ff5a24 !important;color:#fff !important;font:600 11px/18px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif !important;text-align:center !important;vertical-align:top !important;box-shadow:none !important;opacity:1 !important}
+#adminmenu .gsm-vtx-menu-count .pending-count{display:inline !important;padding:0 !important;background:none !important;color:inherit !important;font:inherit !important}
+/* 3.1.52 waiting list: menu numbers (yellow waiting / green email sent / red expired) + mark in the product list */
+#adminmenu .wp-submenu a:has(.gsm-vtx-wl-counts){white-space:nowrap !important}
+#adminmenu .gsm-vtx-wl-counts{display:inline-flex !important;white-space:nowrap !important;margin:2px -6px -2px 3px !important;border-radius:7px !important;overflow:hidden !important;vertical-align:top !important}
+#adminmenu .gsm-vtx-wl-count{display:inline-block !important;box-sizing:border-box !important;min-width:13px !important;height:15px !important;padding:0 3px !important;color:#fff !important;font:700 9.5px/15px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif !important;text-align:center !important}
+#adminmenu .gsm-vtx-wl-count.is-waiting{background:#d97706 !important}
+#adminmenu .gsm-vtx-wl-count.is-sent{background:#16a34a !important}
+#adminmenu .gsm-vtx-wl-count.is-expired{background:#dc2626 !important}
+.gsm-vtx-wl-mark{color:#b45309;font-weight:600;text-decoration:none}
+.gsm-vtx-wl-mark.is-back{color:#15803d}

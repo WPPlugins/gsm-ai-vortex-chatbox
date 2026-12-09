@@ -1,0 +1,9 @@
+.gsm-vtx-monospace-text{font-family:monospace !important}
+.gsm-vtx-hidden{display:none !important}
+.gsm-vtx-guide{margin-top:10px;background:#f0f6fb;padding:15px;border-left:4px solid #1a73e8}
+.gsm-vtx-guide-title{font-size:1.1em;margin-bottom:10px;color:#1a73e8}
+.gsm-vtx-guide-list{margin-bottom:15px;padding-left:20px}
+select.gsm-vtx-route-selector{display:block;height:500px !important;width:100%;max-width:700px;font-family:monospace}
+input[type="text"].gsm-vtx-route-search{width:100%;max-width:700px;margin-bottom:10px;padding:8px}
+.gsm-vtx-admin-footer{display:flex;align-items:center;gap:10px}
+.gsm-vtx-admin-footer > p{margin:0;padding:0}

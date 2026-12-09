@@ -1,0 +1,91 @@
+/* GSM Vortex - Reports screens (2.76): list, new, edit in the admin theme (variables from admin-space.css).
+   WordPress draws these screens - its own parts (list table, boxes, title, publish box) get the theme here. */
+
+/* ---------- frame ---------- */
+.gsm-vtx-space.gsm-vtx-reports { padding-bottom: 0; }
+.gsm-vtx-space.gsm-vtx-reports.wrap { margin-top: 40px; } /* room for WordPress' "Screen Options" tab above it */
+.gsm-vtx-reports > .gsm-vtx-kicker { margin: 0 0 2px; }
+.gsm-vtx-reports .gsm-vtx-reports-actions { position: absolute; top: 24px; right: 28px; z-index: 40; }
+.gsm-vtx-reports h1.wp-heading-inline { margin: 0 10px 0 0; padding: 0; color: var(--vx-text); font: 800 30px/1.2 var(--vx-font); }
+.gsm-vtx-reports .page-title-action { top: -4px; margin-left: 4px; padding: 6px 14px; border-radius: 9px; background: var(--vx-grad); border: 0; color: var(--vx-on-accent) !important; font-weight: 700; text-shadow: none; }
+.gsm-vtx-reports .page-title-action:hover { background: var(--vx-grad); box-shadow: var(--vx-glow); color: var(--vx-on-accent); }
+.gsm-vtx-reports hr.wp-header-end { border: 0; margin: 14px 0 0; }
+.gsm-vtx-reports .gsm-vtx-brandbar, .gsm-vtx-reports .gsm-vtx-brand-bar { margin-top: 26px; }
+
+/* ---------- list ---------- */
+.gsm-vtx-reports .subsubsub { color: var(--vx-faint); }
+.gsm-vtx-reports .subsubsub a { color: var(--vx-muted); }
+.gsm-vtx-reports .subsubsub a.current { color: var(--vx-text); font-weight: 700; }
+.gsm-vtx-reports .subsubsub .count { color: var(--vx-faint); }
+.gsm-vtx-reports .tablenav, .gsm-vtx-reports .displaying-num, .gsm-vtx-reports .tablenav-pages { color: var(--vx-muted); }
+.gsm-vtx-reports .wp-list-table { border: 1px solid var(--vx-line); border-radius: 12px; overflow: hidden; background: var(--vx-panel); box-shadow: none; }
+.gsm-vtx-reports .wp-list-table :is(thead, tfoot) :is(th, td) { background: rgb(var(--vx-a1) / .06); border-color: var(--vx-line); color: var(--vx-th); font: 700 11px/1.4 var(--vx-mono); letter-spacing: .1em; text-transform: uppercase; }
+.gsm-vtx-reports .wp-list-table :is(thead, tfoot) a, .gsm-vtx-reports .wp-list-table .sorting-indicator::before { color: var(--vx-th); }
+.gsm-vtx-reports .wp-list-table tbody tr { background: transparent; }
+.gsm-vtx-reports .wp-list-table.striped > tbody > :nth-child(odd) { background: rgb(var(--vx-a1) / .035); }
+.gsm-vtx-reports .wp-list-table tbody :is(th, td) { color: var(--vx-text); border-top: 1px solid var(--vx-line); box-shadow: none; }
+.gsm-vtx-reports .wp-list-table tbody tr:hover { background: rgb(var(--vx-a1) / .08); }
+.gsm-vtx-reports .wp-list-table .row-title { color: var(--vx-text); font-size: 14px; }
+.gsm-vtx-reports .wp-list-table .row-title:hover { color: var(--vx-accent); }
+.gsm-vtx-reports .wp-list-table .post-state { color: var(--vx-warn); }
+.gsm-vtx-reports .row-actions { color: var(--vx-faint); }
+.gsm-vtx-reports .row-actions a { color: var(--vx-accent); }
+.gsm-vtx-reports .row-actions .trash a, .gsm-vtx-reports .row-actions .delete a { color: var(--vx-bad); }
+.gsm-vtx-reports .row-actions .gsm_send a { font-weight: 700; }
+.gsm-vtx-reports .wp-list-table .no-items td { color: var(--vx-muted); padding: 26px; }
+.gsm-vtx-reports .search-box input[type="search"], .gsm-vtx-reports .tablenav select { background-color: var(--vx-field); border: 1px solid var(--vx-line-strong); border-radius: 8px; color: var(--vx-text); }
+
+/* ---------- edit screen: title, boxes, publish ---------- */
+.gsm-vtx-reports #titlediv #title { background: var(--vx-field); border: 1px solid var(--vx-line-strong); border-radius: 10px; color: var(--vx-text); font-weight: 700; box-shadow: none; }
+.gsm-vtx-reports #titlediv #title:focus { border-color: var(--vx-accent); box-shadow: var(--vx-glow); }
+.gsm-vtx-reports #title-prompt-text { color: var(--vx-faint); }
+.gsm-vtx-reports .postbox { background: var(--vx-panel); border: 1px solid var(--vx-line); border-radius: 14px; box-shadow: none; overflow: hidden; }
+.gsm-vtx-reports .postbox .postbox-header { border-bottom: 1px solid var(--vx-line); background: rgb(var(--vx-a1) / .05); }
+.gsm-vtx-reports .postbox .postbox-header .hndle { color: var(--vx-text); font: 700 12px/1.4 var(--vx-mono); letter-spacing: .14em; text-transform: uppercase; }
+.gsm-vtx-reports .postbox .handle-order-higher, .gsm-vtx-reports .postbox .handle-order-lower, .gsm-vtx-reports .postbox .handlediv { color: var(--vx-muted); }
+.gsm-vtx-reports .postbox .inside { color: var(--vx-text); }
+.gsm-vtx-reports #submitdiv #minor-publishing, .gsm-vtx-reports #submitdiv #major-publishing-actions { background: transparent; border-color: var(--vx-line); }
+.gsm-vtx-reports #submitdiv .misc-pub-section { color: var(--vx-muted); }
+.gsm-vtx-reports #submitdiv .misc-pub-section b, .gsm-vtx-reports #submitdiv .misc-pub-section strong { color: var(--vx-text); }
+.gsm-vtx-reports #submitdiv .misc-pub-section::before, .gsm-vtx-reports #submitdiv #post-status-info { color: var(--vx-faint); }
+.gsm-vtx-reports #delete-action a { color: var(--vx-bad); }
+.gsm-vtx-reports .gsm-vtx-rs-actions { display: flex; flex-wrap: wrap; gap: 6px; }
+.gsm-vtx-reports .gsm-vtx-rs-schedule strong { color: var(--vx-accent); }
+
+/* ---------- report settings form ---------- */
+.gsm-vtx-report-form { max-width: 880px; }
+/* settings left, live email preview right (2.78); one column when the box is narrow */
+.gsm-vtx-report-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: start; }
+@media (min-width: 1400px) {
+	.gsm-vtx-report-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+	.gsm-vtx-report-layout .gsm-vtx-report-preview { position: sticky; top: 46px; }
+}
+.gsm-vtx-rf-presets { margin: 4px 0 18px; padding: 14px 16px; border-radius: 12px; background: rgb(var(--vx-a1) / .08); border: 1px solid var(--vx-line-strong); }
+.gsm-vtx-rf-presets p { margin: 0 0 10px; color: var(--vx-text); }
+.gsm-vtx-rf-presets .button { margin: 0 6px 4px 0; }
+.gsm-vtx-rf-group { margin: 0 0 18px; padding: 14px 16px 16px; border: 1px solid var(--vx-line); border-radius: 12px; background: rgb(var(--vx-a1) / .025); }
+.gsm-vtx-rf-group legend { display: flex; align-items: center; gap: 8px; padding: 0 6px; color: var(--vx-text); font-size: 14px; font-weight: 700; }
+.gsm-vtx-rf-group legend span { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 6px; background: var(--vx-grad); color: var(--vx-on-accent); font: 700 12px/1 var(--vx-mono); }
+.gsm-vtx-rf-group > label { display: block; margin-bottom: 6px; font-weight: 600; }
+.gsm-vtx-rf-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; color: var(--vx-text); }
+.gsm-vtx-rf-row > span { display: inline-flex; align-items: center; gap: 6px; }
+.gsm-vtx-space .gsm-vtx-rf-row input[type="time"] { background: var(--vx-field); border: 1px solid var(--vx-line-strong); border-radius: 8px; color: var(--vx-text); color-scheme: dark; }
+[data-vx-scheme="light"] .gsm-vtx-rf-row input[type="time"] { color-scheme: light; }
+.gsm-vtx-rf-choice { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 10px; padding: 10px 12px; border: 1px solid var(--vx-line); border-radius: 10px; line-height: 2.2; }
+.gsm-vtx-rf-choice input[type="radio"] { margin-top: 8px; }
+.gsm-vtx-rf-choice small { display: inline-block; line-height: 1.5; color: var(--vx-muted); }
+.gsm-vtx-rf-choice em { color: var(--vx-ok); font-style: normal; font-size: 12px; font-weight: 600; }
+.gsm-vtx-rf-choice:has(input[type="radio"]:checked) { border-color: var(--vx-accent); background: rgb(var(--vx-a1) / .08); box-shadow: var(--vx-glow); }
+.gsm-vtx-rf-compare { display: block; margin: 6px 0 0; }
+.gsm-vtx-rf-example { margin: 12px 0 0; padding: 10px 12px; border-radius: 10px; background: rgb(var(--vx-a2) / .1); border: 1px solid rgb(var(--vx-a2) / .3); color: var(--vx-text); }
+.gsm-vtx-rf-example:empty { display: none; }
+.gsm-vtx-rf-sections { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 8px 18px; }
+.gsm-vtx-rf-sections label { display: flex; gap: 8px; align-items: flex-start; padding: 8px 10px; border: 1px solid var(--vx-line); border-radius: 10px; }
+.gsm-vtx-rf-sections label:has(input:checked) { border-color: var(--vx-line-strong); background: rgb(var(--vx-a1) / .06); }
+.gsm-vtx-rf-sections input { margin-top: 3px; }
+.gsm-vtx-rf-sections small { color: var(--vx-muted); }
+.gsm-vtx-rf-sections em { font-style: normal; font: 600 10px/1.6 var(--vx-mono); color: var(--vx-accent-2); background: rgb(var(--vx-a2) / .12); border-radius: 4px; padding: 0 5px; }
+
+@media (max-width: 782px) {
+	.gsm-vtx-reports .gsm-vtx-reports-actions { position: static; margin: 0 0 10px; }
+}
