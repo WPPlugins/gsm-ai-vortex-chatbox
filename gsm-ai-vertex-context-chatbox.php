@@ -5,7 +5,7 @@
  * Description: AI shopping assistant for WordPress and WooCommerce: finds products, fills the cart and answers from your pages. Requires a GSM Vortex account.
  * Author: GSM Solutions
  * Author URI: https://gsm.rs/en/
- * Version: 3.1.65
+ * Version: 3.1.67
  * Requires at least: 6.4
  * Requires PHP: 7.4
  * License: GPLv2 or later
@@ -26,14 +26,33 @@ if(!defined('ABSPATH')) exit;
 /**
  * CHANGELOG
  *
- * 3.1.65 (unreleased) - Custom fields of content that is not a WooCommerce product (author 2026-12-08: one site's case is
+ * 3.1.67 (2026-12-10) - Report a problem (author 2026-12-10): includes/support.php + assets/js/admin-support.js, card
+ *          gsm-vtx-card-support in System (after Export / Import), AJAX gsm_vtx_support_send -> signed hub POST
+ *          /api/v1/site/support (hub: saved, admins mailed, customer confirmation, 5 per hour per site). Technical details
+ *          only when ticked, shown in the card before sending, built in English (gsmVtxSupportDetails); never keys.
+ *          Not connected -> support@gsm.rs + wp.org forum. Manual topic report-a-problem (en + sr).
+ *          Custom data sources (author 2026-12-08 plan, started after the wp.org approval): includes/data-sources.php,
+ *          card gsm-vtx-card-data-sources in Knowledge, option gsmVtxDataSources (max 10: label, path, desc, words, mode
+ *          topic / always, limit 500-20000, cache 0-1440 min, on). rest_do_request() ALWAYS as user 0; cleaned JSON (no
+ *          _links / HTML / empty), valid JSON when cut ("_truncated"), 24000 characters for all sources per question.
+ *          "By topic" = words in the question (beginning of a word, no diacritics) or picked by the brain (/v1/terms gets
+ *          `sources`, plan ai.sources). Data goes inside DATABASE as "site_data" (gsmVtxDataSourcesAdd); log 'ds' -> View
+ *          Chat "Data sources:". Test button = AJAX gsm_vtx_data_source_test (nonce + gsmVtxCan settings). Manual topic
+ *          custom-data-sources (en + sr). One release with 3.1.66 (never built alone); wp.org fallback = tags/3.1.65.
+ * 3.1.66 (2026-12-10, released with 3.1.67) - Under the chat (author 2026-12-09: nobody should sue a shop over an ended sale or a delivery
+ *          promise the AI made): information line gsmVtxInfoNoteText (default by WooCommerce / no WooCommerce, "-" hides
+ *          it) -> C.infoNote; credit line option gsmVtxCredit author / flip / off (default author) -> C.credit. The plugin
+ *          no longer prints the credit markup - the edge chat-box.js draws it (wp.org guideline 10: a service may brand its
+ *          output; old plugins keep their own .gsm-vtx-credits and the edge adds nothing). Card gsm-vtx-card-under in Look
+ *          & texts, manual topic under-the-chat. readme changelog: last 10 versions, older in changelog.txt.
+ * 3.1.65 (2026-12-08) - Custom fields of content that is not a WooCommerce product (author 2026-12-08: one site's case is
  *          only input for a feature that fits many similar sites): gsmVtxPostFieldsText() sends every value as "Label:
  *          value" (ACF field label through the "_<meta key>" field key, repeater sub fields too; else made from the meta
  *          key), keeps short values of ACF number / range / text fields (pure numbers, odds "5-2", prepend / append of ACF
  *          number fields), skips "id" / "ids" as a whole key part anywhere and treats "-" like "_" in the technical key
  *          list; new filter gsm_vtx_post_fields (add / drop / bring back fields, also post meta without ACF).
  *          gsmVtxTextAroundWords() keeps a "Label:" part together with its value. WooCommerce products: unchanged.
- * 3.1.64 (unreleased) - Wider sales credit for the chat (author 2026-12-05: "Vortex gives advice, answers questions and
+ * 3.1.64 (2026-12-05) - Wider sales credit for the chat (author 2026-12-05: "Vortex gives advice, answers questions and
  *          offers products - we credit it far too little"): an order line now also counts as sold via chat when its product
  *          was talked about in the conversation (full name or product link, question or answer) -> _gsm_vtx_chat = mentioned,
  *          or is in the same (most specific) category as a product the chat showed / talked about -> similar. Every
@@ -46,13 +65,13 @@ if(!defined('ABSPATH')) exit;
  *          skip only the bot user agent check, and gsmVtxChatToken issues them a token in automated browsers too); no
  *          require of wp-admin/includes/file.php in the Relevanssi setup (admin-post loads it); readme "External
  *          services" lists the fingerprints (admin email / AI key / install hashes) and the heartbeat AI health counts.
- * 3.1.63 (unreleased) - Busy corner (author 2026-12-03, nelt.com: on phones and tablets every corner of the theme is
+ * 3.1.63 (2026-12-04) - Busy corner (author 2026-12-03, nelt.com: on phones and tablets every corner of the theme is
  *          taken): Chat position card -> "If the corner is taken, move the chat to" (`gsmVtxChatCornerAlt`, '' = do not move,
  *          default), printed as data-vx-alt on the wrapper. The edge chat script (hub cloudflare/assets/chat-box.js) checks
  *          on load, after 1.5 / 4 s, on resize and on close whether a fixed / sticky element of the site (smaller than half
  *          the screen, visible) lies under the closed button, and moves it to the fallback corner (back only on resize /
  *          close, never while scrolling). No breakpoints to set.
- * 3.1.62 (unreleased) - Settings restructured (author 2026-12-03): 7 tabs by what the owner wants to do - Connection,
+ * 3.1.62 (2026-12-03) - Settings restructured (author 2026-12-03): 7 tabs by what the owner wants to do - Connection,
  *          Knowledge (+ page context, personality, Woo rules), Look & texts, Languages (header panel shown open + Translations),
  *          Features (groups sales / contact / on your site), Protection (+ consent, usage tracking), System (server status,
  *          export / import, menu place, AI cache). Right column = Settings > tab > card + every card (admin-settings-nav.js);
@@ -995,7 +1014,7 @@ define('GSM_VTX_DIR', __DIR__);
 define('GSM_VTX_LOCKED', get_option('gsmVtxHubSiteKey', '') === '' || get_option('gsmVtxHubSecret', '') === '');
 $gsmVtxIncludes = GSM_VTX_LOCKED
 	? ['language', 'schema', 'admin-access', 'admin-theme', 'admin-settings-fields', 'hub', 'hub-update', 'locked']
-	: ['language', 'schema', 'i18n', 'shop-languages', 'translate', 'translate-ui', 'server-status', 'settings-transfer', 'core', 'admin-access', 'requests', 'blocked', 'texts', 'woo', 'report-data', 'admin-relevanssi', 'admin-settings', 'stats', 'stats-export', 'reports', 'trial-mail', 'admin-settings-page', 'admin-settings-fields', 'admin-settings-tabs', 'admin-preview', 'prompt', 'context-search', 'search-terms', 'ai-providers', 'admin-wizard', 'setup-google', 'ai-health', 'admin-theme', 'admin-console', 'chat-text', 'safety', 'hub', 'hub-update', 'hub-brain', 'bot-gate', 'feature-page-context', 'feature-search', 'feature-inquiry', 'feature-talk', 'feature-order-status', 'feature-consent', 'feature-faq', 'feature-waitlist', 'manual', 'chat-handler', 'frontend', 'activation'];
+	: ['language', 'schema', 'i18n', 'shop-languages', 'translate', 'translate-ui', 'server-status', 'settings-transfer', 'core', 'admin-access', 'requests', 'blocked', 'texts', 'woo', 'report-data', 'admin-relevanssi', 'admin-settings', 'stats', 'stats-export', 'reports', 'trial-mail', 'admin-settings-page', 'admin-settings-fields', 'admin-settings-tabs', 'admin-preview', 'prompt', 'context-search', 'data-sources', 'search-terms', 'ai-providers', 'admin-wizard', 'setup-google', 'ai-health', 'admin-theme', 'admin-console', 'chat-text', 'safety', 'hub', 'hub-update', 'hub-brain', 'support', 'bot-gate', 'feature-page-context', 'feature-search', 'feature-inquiry', 'feature-talk', 'feature-order-status', 'feature-consent', 'feature-faq', 'feature-waitlist', 'manual', 'chat-handler', 'frontend', 'activation'];
 foreach ($gsmVtxIncludes as $gsmVtxInclude) {
 	# 2.93: the WordPress.org build has no hub-update.php (wp.org updates the plugin itself - guideline 8)
 	if ($gsmVtxInclude === 'hub-update' && !file_exists(GSM_VTX_DIR . '/includes/hub-update.php')) continue;

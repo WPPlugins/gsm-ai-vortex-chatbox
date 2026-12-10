@@ -89,6 +89,9 @@ jQuery(function ($) {
 		cfg.outOfStock = text('gsmVtxOutOfStockText');
 		cfg.chooseOption = text('gsmVtxChooseOptionText');
 		cfg.atcError = text('gsmVtxAtcErrorText');
+		// 3.1.66: information line ("-" = hidden) and credit line under the chat
+		cfg.infoNote = text('gsmVtxInfoNoteText') === '-' ? '' : text('gsmVtxInfoNoteText');
+		cfg.credit = pick('gsmVtxCredit', cfg.credit);
 
 		var box = document.createElement('div');
 		box.innerHTML = P.shell;

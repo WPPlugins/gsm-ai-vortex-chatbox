@@ -46,9 +46,12 @@ function gsmVtxManualMap() {
 			'gsm-vtx-card-relevanssi' => 'product-search',
 			'gsm-vtx-card-depth' => 'context-depth',
 			'gsm-vtx-card-routes' => 'context-routes',
+			'gsm-vtx-card-data-sources' => 'custom-data-sources', // 3.1.67
+			'gsm-vtx-card-support' => 'report-a-problem', // 3.1.67
 			'gsm-vtx-card-look' => 'chat-look',
 			'gsm-vtx-card-position' => 'chat-position', // 3.1.47
 			'gsm-vtx-card-greeting' => 'greeting',
+			'gsm-vtx-card-under' => 'under-the-chat', // 3.1.66
 			'gsm-vtx-card-atc' => 'add-to-cart',
 			'gsm-vtx-card-tooltips' => 'chat-texts',
 			'gsm-vtx-card-texts' => 'chat-texts',

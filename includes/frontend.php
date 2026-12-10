@@ -214,11 +214,7 @@ function gsmVtxChatShellHtml($o) {
 				<?php # honeypot - people never see or fill it, form-filling bots do ?>
 				<input type="text" id="gsm-vtx-hp" class="gsm-vtx-hp" name="gsm_vtx_contact_url" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
 			</div>
-			<div class="gsm-vtx-credits">
-				<a href="<?php echo esc_url('https://gsm.rs/en/?ref=' . rawurlencode(preg_replace('/^www\./i', '', (string)wp_parse_url(home_url(), PHP_URL_HOST))) . '&plugin=vortex'); ?>" target="_blank" rel="nofollow noopener">
-					<img src="<?php echo esc_url(plugins_url('assets/images/gsm.svg', GSM_VTX_FILE)); ?>" width="12" height="12" alt="">GSM Vortex · <strong>GSM Solutions</strong>
-				</a>
-			</div>
+			<?php # 3.1.66: the credit line is drawn by the GSM Vortex service (edge chat-box.js, C.credit) - wp.org guideline 10 ?>
 		</div>
 		<button type="button" id="gsm-vtx-toggle" style="display:none;" aria-label="<?php echo esc_attr($o['title']); ?>">
 			<svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -270,6 +266,8 @@ function gsmVtxChatConfig() {
 		'atcError'		=> gsmVtxText('gsmVtxAtcErrorText'),
 		'waitWords'		=> gsmVtxWaitWords(), // 2.88: [] = the three dots
 		'fallbackText'	=> gsmVtxText('gsmVtxFallbackText'), // 2.91 plan B: offered when the AI cannot answer
+		'infoNote'		=> gsmVtxInfoNote(), // 3.1.66: "AI answers are for information only..." under the input ('' = hidden)
+		'credit'		=> gsmVtxCredit(), // 3.1.66: author / flip / off - the service draws the credit line
 		'stamp'			=> (gsmVtxHubStaging()['stamp'] ?? '') ?: null, // 2.91: staging domain -> diagonal stamp in the chat
 		# store currency (code + symbol) - the chat recognizes a price already written in the answer
 		'currency'		=> function_exists('get_woocommerce_currency') ? [strtolower(get_woocommerce_currency()), html_entity_decode(get_woocommerce_currency_symbol(), ENT_QUOTES, 'UTF-8')] : [],

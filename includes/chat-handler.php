@@ -151,6 +151,9 @@ function gsmVtxHandleChat() {
 			'sort'		=> $searchContext['sort'],
 			'ai'		=> $aiWords
 		]);
+		# 3.1.67: the site's own REST routes (Settings > Knowledge > Custom data sources) as DATABASE "site_data"
+		$brainSources = array_values(array_filter((array)($plan['ai']['sources'] ?? []), 'is_string'));
+		[$databaseData, $dataSourcesUsed] = gsmVtxDataSourcesAdd($databaseData, $userMessage, $searchContext['prev_term'] ?? '', $brainSources);
 
 		$contents = [];
 
@@ -272,7 +275,7 @@ function gsmVtxHandleChat() {
 					$currentLog[] = [
 						'q' => mb_substr($userMessage, 0, 1000),
 						'r' => mb_substr($aiResponse, 0, 8000) 
-					] + ($currentPage ? ['pg' => $currentPage['ref']] : []) + ($notFound ? ['nf' => ['q' => $notFound['q'], 'r' => $notFound['reason']]] : []) + ($fromSearch ? ['src' => 'search'] : []) + ($searchedWords !== '' ? ['kw' => $searchedWords] : []) + ($safety !== '' ? ['sb' => $safety, 'sbx' => $blockedText] : []) + $msgLangs + ($timing ? ['tm' => $timing] : []) + ['t' => current_time('mysql')];
+					] + ($currentPage ? ['pg' => $currentPage['ref']] : []) + ($notFound ? ['nf' => ['q' => $notFound['q'], 'r' => $notFound['reason']]] : []) + ($fromSearch ? ['src' => 'search'] : []) + ($searchedWords !== '' ? ['kw' => $searchedWords] : []) + ($dataSourcesUsed ? ['ds' => implode(', ', $dataSourcesUsed)] : []) + ($safety !== '' ? ['sb' => $safety, 'sbx' => $blockedText] : []) + $msgLangs + ($timing ? ['tm' => $timing] : []) + ['t' => current_time('mysql')];
 
 					// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- own table, write
 					$wpdb->update(
@@ -292,7 +295,7 @@ function gsmVtxHandleChat() {
 					$newLog = [[
 						'q' => mb_substr($userMessage, 0, 1000),
 						'r' => mb_substr($aiResponse, 0, 8000)
-					] + ($currentPage ? ['pg' => $currentPage['ref']] : []) + ($notFound ? ['nf' => ['q' => $notFound['q'], 'r' => $notFound['reason']]] : []) + ($fromSearch ? ['src' => 'search'] : []) + ($searchedWords !== '' ? ['kw' => $searchedWords] : []) + ($safety !== '' ? ['sb' => $safety, 'sbx' => $blockedText] : []) + $msgLangs + ($timing ? ['tm' => $timing] : []) + ['t' => current_time('mysql')]];
+					] + ($currentPage ? ['pg' => $currentPage['ref']] : []) + ($notFound ? ['nf' => ['q' => $notFound['q'], 'r' => $notFound['reason']]] : []) + ($fromSearch ? ['src' => 'search'] : []) + ($searchedWords !== '' ? ['kw' => $searchedWords] : []) + ($dataSourcesUsed ? ['ds' => implode(', ', $dataSourcesUsed)] : []) + ($safety !== '' ? ['sb' => $safety, 'sbx' => $blockedText] : []) + $msgLangs + ($timing ? ['tm' => $timing] : []) + ['t' => current_time('mysql')]];
 
 					// phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery -- own table, write
 					$wpdb->insert(

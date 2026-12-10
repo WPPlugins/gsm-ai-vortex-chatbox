@@ -60,6 +60,16 @@ function gsmVtxTexts() {
 			'help'		=> __('Tooltip of the speaker button in the chat header (turns the chat sounds on / off).', 'gsm-ai-vortex-chatbox'),
 			'feature'	=> 'tooltips', // shown in the "Button tooltips" card (not Woo-only like "Chat texts")
 		],
+		# 3.1.66 (author 2026-12-09): a small line under the input, so nobody can hold the shop to an expired sale, a delivery
+		# time or terms the AI got wrong. "-" = no line (an empty field means the default, like every text here).
+		'gsmVtxInfoNoteText'		=> [
+			'label'		=> __('Information line under the chat', 'gsm-ai-vortex-chatbox'),
+			'default'	=> class_exists('WooCommerce')
+				? __('AI answers are for information only. Prices and terms on the product page apply.', 'gsm-ai-vortex-chatbox')
+				: __('AI answers are for information only. The information on this site applies.', 'gsm-ai-vortex-chatbox'),
+			'help'		=> __('Small line under the message field. It tells customers that the price, delivery and terms on your site apply, not what the AI wrote. Empty = the default in the site language; type a single dash (-) to hide it.', 'gsm-ai-vortex-chatbox'),
+			'feature'	=> 'under',
+		],
 		'gsmVtxSafetyReplyText'		=> [
 			'label'		=> __('Answer stopped by the safety check', 'gsm-ai-vortex-chatbox'),
 			'default'	=> __('These are internal settings and I cannot share them. I will gladly help you with products, orders or delivery.', 'gsm-ai-vortex-chatbox'),
@@ -140,6 +150,32 @@ function gsmVtxEnglishTextDefaults() {
 function gsmVtxTextDefaultsIn($locale) {
 	// 2.98: gsmVtxInLocale always loads the plugin's texts in $locale (the plugin language may differ from the site's)
 	return gsmVtxInLocale($locale, function () { return wp_list_pluck(gsmVtxTexts(), 'default'); });
+}
+
+# 3.1.66: the information line under the chat ('' = hidden by the owner with "-")
+function gsmVtxInfoNote() {
+	$text = gsmVtxText('gsmVtxInfoNoteText');
+	return trim($text) === '-' ? '' : $text;
+}
+
+# 3.1.66: credit line under the chat - author = "GSM Vortex · GSM Solutions" (default), flip = "Powered by GSM Vortex" that
+# turns to the author on hover / tap, off = none. The GSM Vortex service draws it (wp.org guideline 10: services may brand
+# their own output when the code is in the service, not the plugin).
+function gsmVtxCreditChoices() {
+	return [
+		'author'	=> __('Show the author (GSM Vortex · GSM Solutions)', 'gsm-ai-vortex-chatbox'),
+		'flip'		=> __('"Powered by GSM Vortex" - turns to the author on mouse over', 'gsm-ai-vortex-chatbox'),
+		'off'		=> __('Hide', 'gsm-ai-vortex-chatbox'),
+	];
+}
+
+function gsmVtxSanitizeCredit($value) {
+	$value = sanitize_key((string)$value);
+	return isset(gsmVtxCreditChoices()[$value]) ? $value : 'author';
+}
+
+function gsmVtxCredit() {
+	return gsmVtxSanitizeCredit(get_option('gsmVtxCredit', 'author'));
 }
 
 # text for the customer: own text from the settings, otherwise the (translated) default

@@ -88,6 +88,13 @@ function gsmVtxAiSearchKeywords($phrases, $max = 8) {
 
 # line under the question in Statistics > View Chat: "Searched: metalne sanke, sanke"
 function gsmVtxChatLogSearchLine($message) {
-	if (empty($message['kw']) || !is_string($message['kw'])) return '';
-	return '<div class="gsm-vtx-msg-page gsm-vtx-msg-kw"><span class="dashicons dashicons-search" aria-hidden="true"></span>' . esc_html__('Searched:', 'gsm-ai-vortex-chatbox') . ' ' . esc_html($message['kw']) . '</div>';
+	$html = '';
+	if (!empty($message['kw']) && is_string($message['kw'])) {
+		$html .= '<div class="gsm-vtx-msg-page gsm-vtx-msg-kw"><span class="dashicons dashicons-search" aria-hidden="true"></span>' . esc_html__('Searched:', 'gsm-ai-vortex-chatbox') . ' ' . esc_html($message['kw']) . '</div>';
+	}
+	# 3.1.67: custom data sources sent with this question
+	if (!empty($message['ds']) && is_string($message['ds'])) {
+		$html .= '<div class="gsm-vtx-msg-page gsm-vtx-msg-kw"><span class="dashicons dashicons-database" aria-hidden="true"></span>' . esc_html__('Data sources:', 'gsm-ai-vortex-chatbox') . ' ' . esc_html($message['ds']) . '</div>';
+	}
+	return $html;
 }

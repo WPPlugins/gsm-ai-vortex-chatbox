@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: GSM AI Vortex Chatbox 3.1.63\n"
+"Project-Id-Version: GSM AI Vortex Chatbox 3.1.67\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/gsm-ai-vortex-chatbox\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-05T12:27:43+01:00\n"
+"POT-Creation-Date: 2026-12-10T01:33:41+01:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: gsm-ai-vortex-chatbox\n"
@@ -41,7 +41,7 @@ msgstr ""
 
 #: includes/admin-access.php:39
 #: includes/admin-settings-page.php:253
-#: includes/admin-settings.php:296
+#: includes/admin-settings.php:298
 msgid "Settings"
 msgstr ""
 
@@ -174,6 +174,7 @@ msgstr ""
 #: includes/admin-access.php:329
 #: includes/admin-access.php:434
 #: includes/admin-access.php:486
+#: includes/data-sources.php:369
 msgid "Remove"
 msgstr ""
 
@@ -579,14 +580,14 @@ msgid "Install and set up Relevanssi"
 msgstr ""
 
 #: includes/admin-relevanssi.php:53
-#: includes/admin-relevanssi.php:228
+#: includes/admin-relevanssi.php:227
 #: includes/ai-providers.php:370
 msgid "Dismiss"
 msgstr ""
 
 #: includes/admin-relevanssi.php:67
-#: includes/admin-relevanssi.php:252
-#: includes/admin-settings.php:303
+#: includes/admin-relevanssi.php:251
+#: includes/admin-settings.php:305
 #: includes/admin-wizard.php:31
 #: includes/ai-health.php:200
 #: includes/ai-health.php:209
@@ -613,90 +614,92 @@ msgstr ""
 msgid "only the network administrator can install plugins on this site."
 msgstr ""
 
-#: includes/admin-relevanssi.php:91
+#: includes/admin-relevanssi.php:90
 msgid "the download failed."
 msgstr ""
 
-#: includes/admin-relevanssi.php:99
+#: includes/admin-relevanssi.php:98
 msgid "Relevanssi is not active."
 msgstr ""
 
-#: includes/admin-relevanssi.php:158
+#: includes/admin-relevanssi.php:157
 msgid "search operator is not OR"
 msgstr ""
 
-#: includes/admin-relevanssi.php:159
+#: includes/admin-relevanssi.php:158
 msgid "partial words are off"
 msgstr ""
 
-#: includes/admin-relevanssi.php:160
+#: includes/admin-relevanssi.php:159
 msgid "short descriptions (excerpts) are not indexed"
 msgstr ""
 
-#: includes/admin-relevanssi.php:161
+#: includes/admin-relevanssi.php:160
 msgid "custom fields (e.g. contact details or locations) are not indexed"
 msgstr ""
 
 #. translators: %s: comma-separated post type names
-#: includes/admin-relevanssi.php:165
+#: includes/admin-relevanssi.php:164
 #, php-format
 msgid "content not indexed: %s"
 msgstr ""
 
 #. translators: %s: comma-separated taxonomy names
-#: includes/admin-relevanssi.php:167
+#: includes/admin-relevanssi.php:166
 #, php-format
 msgid "not indexed: %s"
 msgstr ""
 
-#: includes/admin-relevanssi.php:203
+#: includes/admin-relevanssi.php:202
 msgid "Building the search index..."
 msgstr ""
 
 #. translators: 1: items indexed so far, 2: all items
-#: includes/admin-relevanssi.php:205
+#: includes/admin-relevanssi.php:204
 #, php-format
 msgid "Indexed %1$d of %2$d"
 msgstr ""
 
 #. translators: %d: number of indexed items
-#: includes/admin-relevanssi.php:207
+#: includes/admin-relevanssi.php:206
 #, php-format
 msgid "Done: Relevanssi indexed %d items. The chat search uses it now."
 msgstr ""
 
-#: includes/admin-relevanssi.php:208
+#: includes/admin-relevanssi.php:207
 msgid "Indexing stopped. Try again, or build the index in Relevanssi > Indexing."
 msgstr ""
 
-#: includes/admin-relevanssi.php:212
+#: includes/admin-relevanssi.php:211
 msgid "Relevanssi is active and the recommended settings are applied."
 msgstr ""
 
-#: includes/admin-relevanssi.php:212
+#: includes/admin-relevanssi.php:211
 msgid "recommended Relevanssi settings are applied."
 msgstr ""
 
-#: includes/admin-relevanssi.php:213
+#: includes/admin-relevanssi.php:212
 msgid "The search index is built next - keep this page open for a moment."
 msgstr ""
 
-#: includes/admin-relevanssi.php:214
+#: includes/admin-relevanssi.php:213
 msgid "Build the search index now"
 msgstr ""
 
 #. translators: 1: plugin name, 2: Relevanssi (search plugin)
-#: includes/admin-relevanssi.php:225
+#: includes/admin-relevanssi.php:224
 #, php-format
 msgid "%1$s can apply recommended %2$s settings for the AI chat: index the content the chat searches (pages, posts, products...) with their categories, tags and short descriptions; OR search with partial words, sorted by relevance. Existing indexed post types and taxonomies are kept."
 msgstr ""
 
-#: includes/admin-relevanssi.php:227
+#: includes/admin-relevanssi.php:226
 #: includes/admin-settings-tabs.php:72
 msgid "Apply recommended settings"
 msgstr ""
 
-#: includes/admin-relevanssi.php:237
+#: includes/admin-relevanssi.php:236
+#: includes/data-sources.php:307
+#: includes/support.php:72
 msgid "Not allowed."
 msgstr ""
 
@@ -761,8 +764,8 @@ msgid "Conversations recorded"
 msgstr ""
 
 #: includes/admin-settings-page.php:89
-#: includes/admin-settings-tabs.php:372
-#: includes/admin-settings-tabs.php:434
+#: includes/admin-settings-tabs.php:382
+#: includes/admin-settings-tabs.php:444
 msgid "Off"
 msgstr ""
 
@@ -821,31 +824,31 @@ msgid "Knowledge"
 msgstr ""
 
 #: includes/admin-settings-page.php:155
-#: includes/admin-settings-tabs.php:145
+#: includes/admin-settings-tabs.php:147
 msgid "Look & texts"
 msgstr ""
 
 #: includes/admin-settings-page.php:156
-#: includes/admin-settings-tabs.php:235
-#: includes/admin-settings-tabs.php:237
+#: includes/admin-settings-tabs.php:245
+#: includes/admin-settings-tabs.php:247
 #: includes/shop-languages.php:272
 #: includes/shop-languages.php:276
 msgid "Languages"
 msgstr ""
 
 #: includes/admin-settings-page.php:157
-#: includes/admin-settings-tabs.php:254
+#: includes/admin-settings-tabs.php:264
 msgid "Features"
 msgstr ""
 
 #: includes/admin-settings-page.php:158
-#: includes/admin-settings-tabs.php:408
+#: includes/admin-settings-tabs.php:418
 #: includes/hub.php:278
 msgid "Protection"
 msgstr ""
 
 #: includes/admin-settings-page.php:159
-#: includes/admin-settings-tabs.php:497
+#: includes/admin-settings-tabs.php:507
 msgid "System"
 msgstr ""
 
@@ -905,7 +908,7 @@ msgid "Model"
 msgstr ""
 
 #: includes/admin-settings-page.php:228
-#: includes/admin-settings-tabs.php:190
+#: includes/admin-settings-tabs.php:192
 #: includes/admin-wizard.php:254
 msgid "Chat title"
 msgstr ""
@@ -1033,8 +1036,8 @@ msgid "Settings:"
 msgstr ""
 
 #: includes/admin-settings-tabs.php:70
-#: includes/admin-settings-tabs.php:373
-#: includes/admin-settings-tabs.php:435
+#: includes/admin-settings-tabs.php:383
+#: includes/admin-settings-tabs.php:445
 #: includes/reports.php:740
 msgid "recommended"
 msgstr ""
@@ -1167,152 +1170,168 @@ msgstr ""
 msgid "Filter routes..."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:148
+#: includes/admin-settings-tabs.php:150
 msgid "Look"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:148
+#: includes/admin-settings-tabs.php:150
 msgid "Color, size and how the chat waits for visitors."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:150
+#: includes/admin-settings-tabs.php:152
 #: includes/admin-wizard.php:258
 msgid "Primary color"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:152
+#: includes/admin-settings-tabs.php:154
 msgid "In the field you can type HEX (#1a73e8), RGB (26, 115, 232) or CMYK (cmyk 89, 50, 0, 9) and press Enter."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:155
+#: includes/admin-settings-tabs.php:157
 msgid "Chat size on desktop"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:155
+#: includes/admin-settings-tabs.php:157
 msgid "Normal (360 x 560 px)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:155
+#: includes/admin-settings-tabs.php:157
 msgid "Expanded (520 px wide, full height)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:155
+#: includes/admin-settings-tabs.php:157
 msgid "The visitor can switch with the expand button (the choice is remembered). On phones (up to 600 px wide) the open chat always uses the full screen."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:156
+#: includes/admin-settings-tabs.php:158
 msgid "Chat on the first visit"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:156
+#: includes/admin-settings-tabs.php:158
 msgid "Minimized by Default"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:156
+#: includes/admin-settings-tabs.php:158
 msgid "Open by Default"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:156
+#: includes/admin-settings-tabs.php:158
 msgid "What the visitor does with the chat later is remembered and wins over this."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:158
+#: includes/admin-settings-tabs.php:160
 msgid "When minimized, seconds between animations (nudge)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:163
+#: includes/admin-settings-tabs.php:165
 msgid "1 = frequent shakes, 60 = once per minute."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:165
+#: includes/admin-settings-tabs.php:167
 msgid "When minimized, how many times it shakes"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:165
+#: includes/admin-settings-tabs.php:167
 msgid "Per page view. 0 = keeps shaking while the chat is minimized."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:168
+#: includes/admin-settings-tabs.php:170
 msgid "Chat sounds (opening, sending, new answer, nudge)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:169
+#: includes/admin-settings-tabs.php:171
 msgid "The same short, quiet sounds on every GSM Vortex chat (made in the browser, no audio files). Visitors can mute them with the speaker button in the chat header; the choice is remembered. Browsers play sound only after the visitor clicks, taps or types on the page. On by default."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:173
+#: includes/admin-settings-tabs.php:175
 msgid "Show product photos in chat answers (cards with photo, price and \"Add to cart\")"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:177
+#: includes/admin-settings-tabs.php:179
 msgid "Show the \"AI\" badge on the chat button"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:178
+#: includes/admin-settings-tabs.php:180
 msgid "The small \"AI\" label at the top right of the round chat button. Turn it off if you prefer the button without it."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:181
+#: includes/admin-settings-tabs.php:183
 msgid "While the AI answers"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:181
+#: includes/admin-settings-tabs.php:183
 msgid "Three dots"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:181
+#: includes/admin-settings-tabs.php:183
 msgid "Words, one after another"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:181
+#: includes/admin-settings-tabs.php:183
 msgid "Words make the wait feel shorter: the visitor sees what is happening. The answer does not come faster."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:183
+#: includes/admin-settings-tabs.php:185
 msgid "Words (comma separated, up to 6)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:183
+#: includes/admin-settings-tabs.php:185
 msgid "Used with \"Words\". Each one is shown for about 2.5 seconds, the last one stays until the answer arrives. Write them in your shop's language; empty = the example in grey."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:189
+#: includes/admin-settings-tabs.php:191
 msgid "Greeting"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:189
+#: includes/admin-settings-tabs.php:191
 msgid "What the visitor sees first when the chat opens."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:191
+#: includes/admin-settings-tabs.php:193
 #: includes/admin-wizard.php:256
 msgid "Welcome message"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:192
+#: includes/admin-settings-tabs.php:194
 msgid "Suggested questions (one per line, up to 4)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:192
+#: includes/admin-settings-tabs.php:194
 msgid ""
 "e.g. Which boxing gloves do you recommend?\n"
 "Do you deliver to my city?"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:192
+#: includes/admin-settings-tabs.php:194
 msgid "Shown as buttons under the welcome message - one click sends the question. Leave empty to hide."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:193
+#: includes/admin-settings-tabs.php:195
 msgid "Text in the empty message field (placeholder)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:193
+#: includes/admin-settings-tabs.php:195
 msgid "e.g. Write your question..."
 msgstr ""
 
+#: includes/admin-settings-tabs.php:199
+msgid "Under the chat"
+msgstr ""
+
+#: includes/admin-settings-tabs.php:199
+msgid "The small lines under the message field: a note that your site's prices and terms apply, and the GSM Vortex credit."
+msgstr ""
+
+#: includes/admin-settings-tabs.php:203
+msgid "Credit line"
+msgstr ""
+
+#: includes/admin-settings-tabs.php:203
+msgid "A small link to GSM Vortex under the chat (nofollow). Thank you for keeping it - it helps other shops find us."
+msgstr ""
+
 #. translators: 1: conversations with an order, 2: all conversations
-#: includes/admin-settings-tabs.php:196
+#: includes/admin-settings-tabs.php:206
 #: includes/stats-export.php:106
 #: includes/stats-export.php:306
 #: includes/stats.php:334
@@ -1321,625 +1340,625 @@ msgstr ""
 msgid "Add to cart"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:196
+#: includes/admin-settings-tabs.php:206
 msgid "The button under products in the answers and its text after adding."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:197
+#: includes/admin-settings-tabs.php:207
 msgid "\"Add to cart\" button"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:198
+#: includes/admin-settings-tabs.php:208
 msgid "After adding"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:201
+#: includes/admin-settings-tabs.php:211
 msgid "Button tooltips"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:201
+#: includes/admin-settings-tabs.php:211
 msgid "Small labels shown on mouse over the chat buttons (and read by screen readers)."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:202
+#: includes/admin-settings-tabs.php:212
 msgid "Send button"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:202
+#: includes/admin-settings-tabs.php:212
 msgid "The send button shows an icon - this text is its tooltip and the label for screen readers."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:203
+#: includes/admin-settings-tabs.php:213
 msgid "New conversation (clear chat)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:204
+#: includes/admin-settings-tabs.php:214
 #: includes/frontend.php:127
 msgid "Minimize"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:205
+#: includes/admin-settings-tabs.php:215
 msgid "Expand / restore (desktop only)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:211
+#: includes/admin-settings-tabs.php:221
 msgid "Chat texts"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:211
+#: includes/admin-settings-tabs.php:221
 msgid "Texts the customer sees in the chat - type them in your shop's language. An empty field uses the default (grey in the field), translated to the site language when a translation exists."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:237
+#: includes/admin-settings-tabs.php:247
 msgid "The plugin language, the languages of your site and the languages the chat speaks with customers. Saved with its own button."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:255
+#: includes/admin-settings-tabs.php:265
 msgid "Extra functions of the chat. Every feature is off until you turn it on."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:257
+#: includes/admin-settings-tabs.php:267
 #: includes/stats.php:575
 #: includes/stats.php:833
 msgid "Sales"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:258
+#: includes/admin-settings-tabs.php:268
 #: includes/stats.php:934
 msgid "Inquiry to the seller"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:258
+#: includes/admin-settings-tabs.php:268
 msgid "When the customer bargains (discount, larger quantity, group offer), asks for a product that is not in stock or wants a person, the chat offers to send an inquiry - it writes the inquiry for the customer, who can change it."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:261
+#: includes/admin-settings-tabs.php:271
 msgid "Offer an inquiry to the seller in the chat"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:262
+#: includes/admin-settings-tabs.php:272
 msgid "The customer sees a button under the answer and a small form: the inquiry, name (optional), email or phone (one is required) and consent. The seller gets an email right away with the inquiry, the contact and the relevant messages; the customer never sees the seller's address. Saved for Statistics only with logging on. Off: the chat recommends the shop's phone / email as before."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:267
+#: includes/admin-settings-tabs.php:277
 msgid "Send inquiries to"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:267
+#: includes/admin-settings-tabs.php:277
 msgid "Empty: where the shop's new-order emails go. More addresses: comma between them."
 msgstr ""
 
 #. translators: %s: default recipient email address
-#: includes/admin-settings-tabs.php:268
+#: includes/admin-settings-tabs.php:278
 #: includes/reports.php:702
 msgid "Email language"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:268
+#: includes/admin-settings-tabs.php:278
 msgid "Language of the email the seller gets (the customer's inquiry stays as they wrote it). Translations are in the plugin's languages folder (.po / .mo) - a new one shows up here by itself."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:269
-#: includes/admin-settings-tabs.php:298
+#: includes/admin-settings-tabs.php:279
+#: includes/admin-settings-tabs.php:308
 #: includes/reports.php:709
 msgid "Email look"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:269
+#: includes/admin-settings-tabs.php:279
 msgid "\"Same as the admin theme\" follows the Theme button at the top (dark mode = dark email; light and auto = light email)."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:272
-#: includes/admin-settings-tabs.php:305
+#: includes/admin-settings-tabs.php:282
+#: includes/admin-settings-tabs.php:315
 #: includes/reports.php:768
 msgid "Subject"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:273
-#: includes/admin-settings-tabs.php:306
+#: includes/admin-settings-tabs.php:283
+#: includes/admin-settings-tabs.php:316
 #: includes/reports.php:769
 msgid "Email preview"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:274
+#: includes/admin-settings-tabs.php:284
 msgid "Live preview with an example inquiry. The language is saved with \"Save Changes\"."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:277
-#: includes/admin-settings-tabs.php:310
-#: includes/admin-settings-tabs.php:327
-#: includes/admin-settings-tabs.php:359
+#: includes/admin-settings-tabs.php:287
+#: includes/admin-settings-tabs.php:320
+#: includes/admin-settings-tabs.php:337
+#: includes/admin-settings-tabs.php:369
 msgid "Texts the customer sees"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:287
+#: includes/admin-settings-tabs.php:297
 msgid "Waiting list - notify me when it is back"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:287
+#: includes/admin-settings-tabs.php:297
 msgid "When a customer asks for a product that is out of stock, the chat offers to leave an email. The seller is told right away who waits for what; the customer gets one email automatically when the product is back in stock."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:290
+#: includes/admin-settings-tabs.php:300
 msgid "Offer \"Notify me when it is back\" for products that are out of stock"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:291
+#: includes/admin-settings-tabs.php:301
 msgid "The customer leaves only an email (and agrees to it) - only in the chat. Saved: product, email, date, language of the site. Menu \"Waiting list\" shows who waits for what and since when; Reports can include it. Entries are deleted after the days below."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:296
+#: includes/admin-settings-tabs.php:306
 msgid "Keep entries for (days)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:296
+#: includes/admin-settings-tabs.php:306
 msgid "Waiting: deleted this many days after joining. Notified: this many days after the email (so \"bought after the email\" can be counted)."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:297
+#: includes/admin-settings-tabs.php:307
 msgid "Tell the seller at"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:297
+#: includes/admin-settings-tabs.php:307
 msgid "Empty: the same addresses as the inquiries (or where new-order emails go). More addresses: comma between them."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:298
+#: includes/admin-settings-tabs.php:308
 msgid "For both emails - to the customer and to the seller (the switch above the preview shows each). The customer's email is in the language of the site they used."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:301
+#: includes/admin-settings-tabs.php:311
 msgid "Email"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:302
+#: includes/admin-settings-tabs.php:312
 msgid "To the customer"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:303
+#: includes/admin-settings-tabs.php:313
 msgid "To the seller"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:307
+#: includes/admin-settings-tabs.php:317
 msgid "Live preview with a product of the shop."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:320
+#: includes/admin-settings-tabs.php:330
 msgid "Order status in the chat"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:320
+#: includes/admin-settings-tabs.php:330
 msgid "The customer enters the order number and the email used for the order and gets the order status from WooCommerce - nothing else."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:323
+#: includes/admin-settings-tabs.php:333
 msgid "Let customers check the status of their order in the chat"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:324
+#: includes/admin-settings-tabs.php:334
 msgid "The check is done by the site, not by the AI: the number AND the email must match. Only the status is shown (e.g. \"Processing\") - no address, items, totals or dates. A wrong number, a wrong email or no order give the same message. At most 5 checks per hour per visitor; the email is not saved."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:337
+#: includes/admin-settings-tabs.php:347
 msgid "Contact"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:338
+#: includes/admin-settings-tabs.php:348
 msgid "Talk to the seller"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:338
+#: includes/admin-settings-tabs.php:348
 msgid "The customer opens WhatsApp or Viber with a ready message - their last question and the page they are on. Button in the chat header; the chat also offers it when the customer wants a person."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:349
+#: includes/admin-settings-tabs.php:359
 msgid "Nothing is sent by the site - the customer's own app opens with the message, the customer sends it. No AI call. Viber does not fill the text on every device, so the message is also copied for pasting."
 msgstr ""
 
 #. translators: %s: phone number as it will be used
-#: includes/admin-settings-tabs.php:353
+#: includes/admin-settings-tabs.php:363
 #, php-format
 msgid "Used: %s"
 msgstr ""
 
 #. translators: %s: phone number as it will be used
-#: includes/admin-settings-tabs.php:353
+#: includes/admin-settings-tabs.php:363
 msgid "Not a valid number - check it."
 msgstr ""
 
 #. translators: %s: phone number as it will be used
-#: includes/admin-settings-tabs.php:354
+#: includes/admin-settings-tabs.php:364
 msgid "Phone number (WhatsApp and Viber)"
 msgstr ""
 
 #. translators: %s: phone number as it will be used
-#: includes/admin-settings-tabs.php:354
+#: includes/admin-settings-tabs.php:364
 msgid "A number (a local one gets the shop country's code) or a shortcode that prints it, e.g. [telephone]."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:355
+#: includes/admin-settings-tabs.php:365
 msgid "Other number for Viber (optional)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:355
+#: includes/admin-settings-tabs.php:365
 msgid "same as above"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:355
+#: includes/admin-settings-tabs.php:365
 msgid "Only if Viber uses a different number. A number or a shortcode."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:358
+#: includes/admin-settings-tabs.php:368
 msgid "Working hours / note (WhatsApp and Viber)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:358
+#: includes/admin-settings-tabs.php:368
 msgid "e.g. Weekdays 9-17h, Saturday 9-14h. We usually reply within a few minutes."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:358
+#: includes/admin-settings-tabs.php:368
 msgid "Shown above the WhatsApp / Viber buttons, in your words. Empty = not shown."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:368
+#: includes/admin-settings-tabs.php:378
 msgid "On your site"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:370
+#: includes/admin-settings-tabs.php:380
 msgid "Site search uses the chat"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:370
+#: includes/admin-settings-tabs.php:380
 msgid "The search field of your site leads visitors to the chat, which understands whole questions (\"gloves for beginners up to 3000\"), word endings and typing without diacritics."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:372
+#: includes/admin-settings-tabs.php:382
 msgid "The site search works as before."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:373
+#: includes/admin-settings-tabs.php:383
 msgid "Suggest the chat"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:373
+#: includes/admin-settings-tabs.php:383
 msgid "While the visitor types in the search field, a row \"Ask the assistant: ...\" appears under it; one click asks the chat. Enter still searches the site. If your theme already shows its own suggestions while typing and you want to keep them, leave this feature off."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:374
+#: includes/admin-settings-tabs.php:384
 msgid "Replace the search with the chat"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:374
+#: includes/admin-settings-tabs.php:384
 msgid "A click on the search field opens the chat with the cursor ready - the visitor types the question there. The chat shows a link \"Show regular search results\" for exact names or product codes."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:377
+#: includes/admin-settings-tabs.php:387
 msgid "Every question sent to the chat is an AI request (uses your AI account) - with \"Replace\" every search becomes one. Bots still cannot use the chat. Conversations started from the search are counted in Statistics."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:384
+#: includes/admin-settings-tabs.php:394
 msgid "Search field (CSS selector)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:384
+#: includes/admin-settings-tabs.php:394
 msgid "Leave empty: every search field named \"s\" (WordPress, WooCommerce and most themes). Change only if your theme's search field is not found."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:388
+#: includes/admin-settings-tabs.php:398
 msgid "FAQ for the admin"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:388
+#: includes/admin-settings-tabs.php:398
 msgid "Pages and products visitors keep asking the chat about are listed in GSM Vortex > FAQ, with their questions by topic and an AI suggestion of the missing answers - you add them to the page yourself."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:391
+#: includes/admin-settings-tabs.php:401
 msgid "Collect the questions per page / product and show the FAQ"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:392
+#: includes/admin-settings-tabs.php:402
 msgid "A question belongs to the page it was asked on and to the item the answer is about (any post type). When enough visitors asked about an item, the AI reads the page once and sorts the questions: already on the page, missing, or not for this page - you only see what is missing (one short AI call per item). Saved only with statistics logging on; the plugin never changes your pages. When turned on, conversations of the last 90 days are read once. Works best with \"Chat knows the page\"."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:395
+#: includes/admin-settings-tabs.php:405
 msgid "Show an item when this many different visitors asked"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:395
+#: includes/admin-settings-tabs.php:405
 msgid "2 - 50, default 3. One visitor asking five times counts once."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:409
+#: includes/admin-settings-tabs.php:419
 msgid "reCAPTCHA v3"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:409
+#: includes/admin-settings-tabs.php:419
 msgid "Invisible check that the visitor is a person - bots do not spend your AI credit."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:412
+#: includes/admin-settings-tabs.php:422
 msgid "API Key:"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:414
+#: includes/admin-settings-tabs.php:424
 msgid "Secret Key:"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:416
+#: includes/admin-settings-tabs.php:426
 #: includes/admin-wizard.php:284
 msgid "Test keys"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:421
+#: includes/admin-settings-tabs.php:431
 #: includes/blocked.php:19
 msgid "Hourly limit"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:421
+#: includes/admin-settings-tabs.php:431
 msgid "How many questions one visitor may ask per hour, and what the visitor sees after that."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:422
+#: includes/admin-settings-tabs.php:432
 msgid "Requests per hour"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:423
+#: includes/admin-settings-tabs.php:433
 msgid "Message when the limit is reached"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:432
+#: includes/admin-settings-tabs.php:442
 msgid "Privacy: the chat waits for consent"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:432
+#: includes/admin-settings-tabs.php:442
 msgid "Nothing is asked or saved until the visitor accepts your site's cookie / privacy banner. Until then the chat button is dimmed and a click shows the banner again."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:434
+#: includes/admin-settings-tabs.php:444
 msgid "The chat works without waiting for a banner (as before)."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:435
+#: includes/admin-settings-tabs.php:445
 msgid "Automatic"
 msgstr ""
 
 #. translators: %s: cookie banner name
-#: includes/admin-settings-tabs.php:435
+#: includes/admin-settings-tabs.php:445
 #, php-format
 msgid "Found on this site: %s banner."
 msgstr ""
 
 #. translators: %s: cookie banner name
-#: includes/admin-settings-tabs.php:435
+#: includes/admin-settings-tabs.php:445
 msgid "No known banner found on this site (Basel theme popup, Cookie Notice) - use \"Custom\" or leave it off."
 msgstr ""
 
 #. translators: %s: cookie banner name
-#: includes/admin-settings-tabs.php:436
+#: includes/admin-settings-tabs.php:446
 #: includes/feature-consent.php:57
 msgid "Custom banner"
 msgstr ""
 
 #. translators: %s: cookie banner name
-#: includes/admin-settings-tabs.php:436
+#: includes/admin-settings-tabs.php:446
 msgid "For another banner: the cookie it saves when the visitor accepts."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:439
+#: includes/admin-settings-tabs.php:449
 msgid "With consent required the site also refuses chat messages, inquiries and order checks sent without it."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:442
+#: includes/admin-settings-tabs.php:452
 msgid "Custom: cookie name"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:442
+#: includes/admin-settings-tabs.php:452
 msgid "A * at the end = any ending (e.g. my_consent_*)."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:443
+#: includes/admin-settings-tabs.php:453
 msgid "Custom: value when accepted"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:443
+#: includes/admin-settings-tabs.php:453
 msgid "Empty = the cookie exists."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:444
+#: includes/admin-settings-tabs.php:454
 msgid "Custom: banner (CSS selector)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:444
+#: includes/admin-settings-tabs.php:454
 msgid "Shown again when the visitor clicks the dimmed chat."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:446
+#: includes/admin-settings-tabs.php:456
 msgid "Hide the chat while this is on screen (CSS selector)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:446
+#: includes/admin-settings-tabs.php:456
 msgid "E.g. an age check that must stay on top: the chat is hidden while it is visible. Empty = never hidden."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:450
+#: includes/admin-settings-tabs.php:460
 msgid "Products for adults only (18+)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:450
+#: includes/admin-settings-tabs.php:460
 msgid "None"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:450
+#: includes/admin-settings-tabs.php:460
 msgid "The whole shop"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:450
+#: includes/admin-settings-tabs.php:460
 msgid "Chosen categories (and their subcategories)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:450
+#: includes/admin-settings-tabs.php:460
 msgid "The chat never asks for the age. Only when a visitor says or shows they are under 18, it does not help them buy these products. Alcohol, tobacco and vapes are recognized even without this setting."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:452
+#: includes/admin-settings-tabs.php:462
 msgid "Categories for adults only"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:459
+#: includes/admin-settings-tabs.php:469
 msgid "Used with \"Chosen categories\". Ctrl / Cmd + click selects more than one."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:464
+#: includes/admin-settings-tabs.php:474
 msgid "Test visitors"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:464
+#: includes/admin-settings-tabs.php:474
 msgid "Your own and your testers' IP addresses: their conversations are saved and can be viewed (Statistics > Test conversations), but they are not in any number, report or \"Stopped before the AI\" counter, and they are never stopped after blocked answers - a security audit can send all its attacks."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:466
+#: includes/admin-settings-tabs.php:476
 msgid "IP addresses (one per line)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:466
+#: includes/admin-settings-tabs.php:476
 msgid "Exact addresses only - not ranges: a range would also hide real customers of the same mobile operator. Mobile and home addresses change from time to time; add the new one when it does."
 msgstr ""
 
 #. translators: %s: the visitor's IP address
-#: includes/admin-settings-tabs.php:470
+#: includes/admin-settings-tabs.php:480
 #, php-format
 msgid "Add my address (%s)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:474
+#: includes/admin-settings-tabs.php:484
 msgid "Error message"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:474
+#: includes/admin-settings-tabs.php:484
 msgid "Shown to visitors when the AI does not respond (platform error, limit reached, timeout). Admins see the platform's error details."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:475
+#: includes/admin-settings-tabs.php:485
 msgid "Message"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:478
+#: includes/admin-settings-tabs.php:488
 msgid "Usage tracking"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:478
+#: includes/admin-settings-tabs.php:488
 msgid "Conversations, devices and \"Add to cart\" clicks are saved for the Statistics page."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:482
+#: includes/admin-settings-tabs.php:492
 msgid "Enable database logging (Conversations, IP, ATC hits)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:484
+#: includes/admin-settings-tabs.php:494
 msgid "<strong>ATC hits</strong> = how many times a visitor clicked the \"Add to Cart\" button inside the AI chat (per conversation)."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:500
+#: includes/admin-settings-tabs.php:511
 msgid "Menu and cache"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:500
+#: includes/admin-settings-tabs.php:511
 msgid "Where GSM Vortex sits in the WordPress menu (for all users) and the saved AI answers."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:503
+#: includes/admin-settings-tabs.php:514
 #: includes/admin-theme.php:332
 msgid "Menu place (all users)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:512
+#: includes/admin-settings-tabs.php:523
 msgid "Clear AI Cache"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:528
+#: includes/admin-settings-tabs.php:539
 msgid "Top left"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:529
+#: includes/admin-settings-tabs.php:540
 msgid "Top right"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:530
+#: includes/admin-settings-tabs.php:541
 msgid "Bottom left"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:531
+#: includes/admin-settings-tabs.php:542
 msgid "Bottom right"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:533
+#: includes/admin-settings-tabs.php:544
 msgid "Chat position"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:533
+#: includes/admin-settings-tabs.php:544
 msgid "Where the chat button sits and where the open chat appears. Move it away from other buttons (WhatsApp, cookie bar, scroll to top)."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:539
-#: includes/admin-settings-tabs.php:566
+#: includes/admin-settings-tabs.php:550
+#: includes/admin-settings-tabs.php:577
 msgid "Corner of the chat"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:553
+#: includes/admin-settings-tabs.php:564
 msgid "Click: move here"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:557
+#: includes/admin-settings-tabs.php:568
 msgid "Click a corner of the screen to move the chat"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:572
+#: includes/admin-settings-tabs.php:583
 msgid "POS · Corner"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:575
+#: includes/admin-settings-tabs.php:586
 msgid "Side offset"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:575
+#: includes/admin-settings-tabs.php:586
 msgid "Top / bottom offset"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:583
+#: includes/admin-settings-tabs.php:594
 msgid "Layer of the minimized chat (z-index)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:586
+#: includes/admin-settings-tabs.php:597
 msgid "ALT · Layer (z-index)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:589
+#: includes/admin-settings-tabs.php:600
 msgid "Bottom right, no offset, layer 9999 - as before"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:589
+#: includes/admin-settings-tabs.php:600
 #: includes/stats.php:569
 #: includes/stats.php:609
 msgid "Reset"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:594
+#: includes/admin-settings-tabs.php:605
 msgid "If the corner is taken, move the chat to"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:594
+#: includes/admin-settings-tabs.php:605
 msgid "Do not move (as before)"
 msgstr ""
 
-#: includes/admin-settings-tabs.php:594
+#: includes/admin-settings-tabs.php:605
 msgid "On every screen (phone, tablet, computer) the chat checks whether a button, logo or bar of your site that stays in place while scrolling lies under it. If so, it moves to this corner; if that one is taken too, it stays where you put it. Page content and full-screen backgrounds do not count. No screen sizes to set."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:596
+#: includes/admin-settings-tabs.php:607
 msgid "Corner: click anywhere on the screen near the corner you want, or turn the POS switch. Offsets: turn the X / Y knobs (mouse, wheel or arrow keys) or type the numbers - they are added to the usual distance from the edge (0 = as before). Reset puts everything back: bottom right, 0 / 0, layer 9999. In the top corners the open chat opens downwards. On phones the button keeps the corner, offsets up to 60 px; the open chat always fills the screen."
 msgstr ""
 
-#: includes/admin-settings-tabs.php:597
+#: includes/admin-settings-tabs.php:608
 msgid "Layer: only for the minimized button - 9999 (default) keeps it under the menus of your theme, a higher number puts it above other buttons and bars. The open chat is always on top of everything."
 msgstr ""
 
@@ -1995,55 +2014,55 @@ msgstr ""
 msgid "Preview is not available - the chat files come from the GSM Vortex service, which could not be reached yet."
 msgstr ""
 
-#: includes/admin-settings.php:304
+#: includes/admin-settings.php:306
 msgid "Security check failed."
 msgstr ""
 
-#: includes/admin-settings.php:334
+#: includes/admin-settings.php:336
 msgid "Fast (recommended)"
 msgstr ""
 
-#: includes/admin-settings.php:335
+#: includes/admin-settings.php:337
 msgid "The AI thinks briefly before each answer. Visitors usually get the answer in 3-5 seconds."
 msgstr ""
 
-#: includes/admin-settings.php:336
+#: includes/admin-settings.php:338
 msgid "About three times faster (measured: about 4 s instead of about 12 s per answer)"
 msgstr ""
 
-#: includes/admin-settings.php:336
+#: includes/admin-settings.php:338
 msgid "Fewer tokens - every answer costs less"
 msgstr ""
 
-#: includes/admin-settings.php:337
+#: includes/admin-settings.php:339
 msgid "On rare, complicated questions (many conditions at once) an answer can be a little less thorough"
 msgstr ""
 
-#: includes/admin-settings.php:340
+#: includes/admin-settings.php:342
 msgid "Careful"
 msgstr ""
 
-#: includes/admin-settings.php:341
+#: includes/admin-settings.php:343
 msgid "The AI thinks as long as the model decides before each answer."
 msgstr ""
 
-#: includes/admin-settings.php:342
+#: includes/admin-settings.php:344
 msgid "The most thorough answers to complicated questions"
 msgstr ""
 
-#: includes/admin-settings.php:343
+#: includes/admin-settings.php:345
 msgid "Visitors wait about three times longer (often 10-17 seconds)"
 msgstr ""
 
-#: includes/admin-settings.php:343
+#: includes/admin-settings.php:345
 msgid "Thinking uses more tokens - every answer costs more"
 msgstr ""
 
-#: includes/admin-settings.php:347
+#: includes/admin-settings.php:349
 msgid "Answer speed"
 msgstr ""
 
-#: includes/admin-settings.php:359
+#: includes/admin-settings.php:361
 msgid "Applies to Google Gemini 3 and newer models (Vertex AI and Gemini API). With other platforms and models the answers are the same with both choices."
 msgstr ""
 
@@ -3043,6 +3062,118 @@ msgstr ""
 
 #: includes/core.php:203
 msgid "Find an SMTP plugin"
+msgstr ""
+
+#: includes/data-sources.php:142
+msgid "No GET route with this path on the site."
+msgstr ""
+
+#: includes/data-sources.php:309
+msgid "Type a route path, e.g. /my-plugin/v1/items"
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: error message of the route
+#: includes/data-sources.php:313
+#, php-format
+msgid "The route answered %1$d for a visitor: %2$s"
+msgstr ""
+
+#. translators: %s: number of characters
+#: includes/data-sources.php:318
+#, php-format
+msgid "OK - %s characters go to the AI with a question."
+msgstr ""
+
+#: includes/data-sources.php:319
+msgid "Cut to the limit - raise the limit or add a query that returns less."
+msgstr ""
+
+#: includes/data-sources.php:327
+msgid "Custom data sources"
+msgstr ""
+
+#: includes/data-sources.php:327
+msgid "Data that your theme or plugins already serve as JSON (REST routes) - tables, timetables, locations, results. The chat reads it like your pages."
+msgstr ""
+
+#: includes/data-sources.php:329
+msgid "Each route is called inside WordPress as a visitor (never as you), so only public data can reach the chat. \"Always\" sends the data with every question - keep those small; \"By topic\" only when the question has one of the words, or the description fits it."
+msgstr ""
+
+#: includes/data-sources.php:335
+msgid "Add a data source"
+msgstr ""
+
+#: includes/data-sources.php:341
+msgid "Testing ..."
+msgstr ""
+
+#: includes/data-sources.php:341
+msgid "The test did not answer."
+msgstr ""
+
+#: includes/data-sources.php:354
+msgid "Name"
+msgstr ""
+
+#: includes/data-sources.php:354
+msgid "e.g. League table"
+msgstr ""
+
+#: includes/data-sources.php:355
+msgid "Route path"
+msgstr ""
+
+#: includes/data-sources.php:357
+msgid "What is in it (for the AI)"
+msgstr ""
+
+#: includes/data-sources.php:357
+msgid "e.g. current standings: team, points, wins, losses"
+msgstr ""
+
+#: includes/data-sources.php:359
+msgid "Send to the AI"
+msgstr ""
+
+#: includes/data-sources.php:359
+msgid "By topic"
+msgstr ""
+
+#: includes/data-sources.php:359
+msgid "Always"
+msgstr ""
+
+#: includes/data-sources.php:360
+msgid "Words (comma separated)"
+msgstr ""
+
+#: includes/data-sources.php:360
+msgid "table, standings, points"
+msgstr ""
+
+#: includes/data-sources.php:360
+msgid "A word may be the beginning of a word: \"tabel\" also finds \"tabela\" and \"tabeli\"."
+msgstr ""
+
+#: includes/data-sources.php:363
+msgid "Max characters"
+msgstr ""
+
+#: includes/data-sources.php:364
+msgid "Keep for (minutes)"
+msgstr ""
+
+#: includes/data-sources.php:364
+msgid "0 = ask the route every time (when the site has its own cache)."
+msgstr ""
+
+#: includes/data-sources.php:367
+msgid "On"
+msgstr ""
+
+#: includes/data-sources.php:368
+msgid "Test"
 msgstr ""
 
 #: includes/feature-faq.php:248
@@ -5130,8 +5261,12 @@ msgstr ""
 msgid "Better not keep this here:"
 msgstr ""
 
-#: includes/search-terms.php:92
+#: includes/search-terms.php:93
 msgid "Searched:"
+msgstr ""
+
+#: includes/search-terms.php:97
+msgid "Data sources:"
 msgstr ""
 
 #: includes/server-status.php:16
@@ -6708,6 +6843,109 @@ msgstr ""
 msgid "Preview only - disabled in admin"
 msgstr ""
 
+#: includes/support.php:20
+msgid "The chat does not answer or is not shown"
+msgstr ""
+
+#: includes/support.php:21
+msgid "Wrong or strange answers"
+msgstr ""
+
+#: includes/support.php:22
+msgid "Settings / setup"
+msgstr ""
+
+#: includes/support.php:23
+msgid "Plan, payment, account"
+msgstr ""
+
+#: includes/support.php:24
+msgid "Something else"
+msgstr ""
+
+#: includes/support.php:77
+msgid "Please describe the problem in a few words (at least 10 characters)."
+msgstr ""
+
+#: includes/support.php:78
+msgid "Enter an email address where we can answer you."
+msgstr ""
+
+#: includes/support.php:79
+msgid "This site is not connected to a GSM Vortex account - write to support@gsm.rs instead."
+msgstr ""
+
+#: includes/support.php:84
+msgid "Sent. Thank you - we will answer you by email (a confirmation is on its way)."
+msgstr ""
+
+#: includes/support.php:85
+msgid "Several reports were sent in the last hour. Please write to support@gsm.rs."
+msgstr ""
+
+#: includes/support.php:86
+#: includes/support.php:142
+msgid "The report could not be sent right now. Please write to support@gsm.rs."
+msgstr ""
+
+#: includes/support.php:96
+msgid "Report a problem"
+msgstr ""
+
+#: includes/support.php:96
+msgid "Something does not work? Tell us here - the GSM Vortex team answers by email."
+msgstr ""
+
+#: includes/support.php:98
+msgid "This site is not connected to a GSM Vortex account yet. Write to support@gsm.rs or ask on the WordPress.org support forum."
+msgstr ""
+
+#: includes/support.php:99
+msgid "Support forum"
+msgstr ""
+
+#: includes/support.php:107
+msgid "What is it about?"
+msgstr ""
+
+#: includes/support.php:113
+msgid "Your email for the answer"
+msgstr ""
+
+#: includes/support.php:118
+msgid "What happens, and what did you expect?"
+msgstr ""
+
+#: includes/support.php:119
+msgid "e.g. Since yesterday the chat answers \"error\" to every question on the product pages."
+msgstr ""
+
+#: includes/support.php:121
+msgid "Attach technical details (helps us find the cause faster)"
+msgstr ""
+
+#: includes/support.php:123
+msgid "Exactly what is attached"
+msgstr ""
+
+#: includes/support.php:124
+msgid "Never your AI keys, passwords, conversations or customer data."
+msgstr ""
+
+#: includes/support.php:130
+msgid "Send the report"
+msgstr ""
+
+#. translators: %s: support email address
+#: includes/support.php:135
+#, php-format
+msgid "Sent to GSM Solutions through the GSM Vortex service. You can also write to %s."
+msgstr ""
+
+#: includes/support.php:142
+msgid "Sending ..."
+msgstr ""
+
 #: includes/texts.php:18
 msgid "Cart link"
 msgstr ""
@@ -6813,320 +7051,348 @@ msgstr ""
 msgid "Tooltip of the speaker button in the chat header (turns the chat sounds on / off)."
 msgstr ""
 
-#: includes/texts.php:64
-msgid "Answer stopped by the safety check"
-msgstr ""
-
-#: includes/texts.php:65
-msgid "These are internal settings and I cannot share them. I will gladly help you with products, orders or delivery."
-msgstr ""
-
 #: includes/texts.php:66
-msgid "Sent instead of an AI answer that the safety check stopped (a copy of the chat instructions or an invented discount code)."
+msgid "Information line under the chat"
+msgstr ""
+
+#: includes/texts.php:68
+msgid "AI answers are for information only. Prices and terms on the product page apply."
 msgstr ""
 
 #: includes/texts.php:69
-msgid "Assistant not available - with search results"
+msgid "AI answers are for information only. The information on this site applies."
 msgstr ""
 
 #: includes/texts.php:70
-msgid "The assistant is not available right now. Here is what I found on the site:"
-msgstr ""
-
-#: includes/texts.php:71
-msgid "Shown above the site's own search results when the GSM Vortex service cannot be reached."
+msgid "Small line under the message field. It tells customers that the price, delivery and terms on your site apply, not what the AI wrote. Empty = the default in the site language; type a single dash (-) to hide it."
 msgstr ""
 
 #: includes/texts.php:74
-msgid "Assistant not available - nothing found"
+msgid "Answer stopped by the safety check"
 msgstr ""
 
 #: includes/texts.php:75
-msgid "The assistant is not available right now. Please try again in a few minutes."
+msgid "These are internal settings and I cannot share them. I will gladly help you with products, orders or delivery."
 msgstr ""
 
 #: includes/texts.php:76
-msgid "Shown when the GSM Vortex service cannot be reached and the site search found nothing."
+msgid "Sent instead of an AI answer that the safety check stopped (a copy of the chat instructions or an invented discount code)."
 msgstr ""
 
 #: includes/texts.php:79
-msgid "Teaser text"
+msgid "Assistant not available - with search results"
 msgstr ""
 
 #: includes/texts.php:80
-msgid "Have a question about this product?"
+msgid "The assistant is not available right now. Here is what I found on the site:"
 msgstr ""
 
 #: includes/texts.php:81
+msgid "Shown above the site's own search results when the GSM Vortex service cannot be reached."
+msgstr ""
+
+#: includes/texts.php:84
+msgid "Assistant not available - nothing found"
+msgstr ""
+
+#: includes/texts.php:85
+msgid "The assistant is not available right now. Please try again in a few minutes."
+msgstr ""
+
+#: includes/texts.php:86
+msgid "Shown when the GSM Vortex service cannot be reached and the site search found nothing."
+msgstr ""
+
+#: includes/texts.php:89
+msgid "Teaser text"
+msgstr ""
+
+#: includes/texts.php:90
+msgid "Have a question about this product?"
+msgstr ""
+
+#: includes/texts.php:91
 msgid "Bubble next to the chat button on product pages. Empty = the default text in the site language."
 msgstr ""
 
-#: includes/texts.php:85
+#: includes/texts.php:95
 msgid "Waiting list button"
 msgstr ""
 
-#: includes/texts.php:85
+#: includes/texts.php:95
 msgid "Notify me when it is back"
 msgstr ""
 
-#: includes/texts.php:85
+#: includes/texts.php:95
 msgid "Button the chat offers under its answer about a product that is out of stock."
 msgstr ""
 
-#: includes/texts.php:86
-#: includes/texts.php:93
+#: includes/texts.php:96
+#: includes/texts.php:103
 msgid "Form: first line"
 msgstr ""
 
-#: includes/texts.php:86
+#: includes/texts.php:96
 msgid "Leave your email - we will write to you once, when the product is back in stock."
 msgstr ""
 
-#: includes/texts.php:87
+#: includes/texts.php:97
 msgid "Form: email field"
 msgstr ""
 
-#: includes/texts.php:87
+#: includes/texts.php:97
 msgid "Your email"
 msgstr ""
 
-#: includes/texts.php:88
-#: includes/texts.php:96
+#: includes/texts.php:98
+#: includes/texts.php:106
 msgid "Form: consent"
 msgstr ""
 
-#: includes/texts.php:88
+#: includes/texts.php:98
 msgid "I agree to get one email about this product."
 msgstr ""
 
-#: includes/texts.php:89
-#: includes/texts.php:97
+#: includes/texts.php:99
+#: includes/texts.php:107
 msgid "Form: send button"
 msgstr ""
 
-#: includes/texts.php:89
+#: includes/texts.php:99
 msgid "Notify me"
 msgstr ""
 
-#: includes/texts.php:90
-#: includes/texts.php:98
+#: includes/texts.php:100
+#: includes/texts.php:108
 msgid "After sending"
 msgstr ""
 
-#: includes/texts.php:90
+#: includes/texts.php:100
 msgid "Thank you! We will let you know when it is back in stock."
 msgstr ""
 
-#: includes/texts.php:91
+#: includes/texts.php:101
 msgid "Wrong email"
 msgstr ""
 
-#: includes/texts.php:91
+#: includes/texts.php:101
 msgid "Enter a valid email address."
 msgstr ""
 
-#: includes/texts.php:92
+#: includes/texts.php:102
 msgid "Inquiry button"
 msgstr ""
 
-#: includes/texts.php:92
+#: includes/texts.php:102
 msgid "Send an inquiry to the seller"
 msgstr ""
 
-#: includes/texts.php:92
+#: includes/texts.php:102
 msgid "Button the chat offers under its answer."
 msgstr ""
 
-#: includes/texts.php:93
+#: includes/texts.php:103
 msgid "Check the inquiry and leave your email or phone - the seller will contact you."
 msgstr ""
 
-#: includes/texts.php:94
+#: includes/texts.php:104
 msgid "Form: name field"
 msgstr ""
 
-#: includes/texts.php:94
+#: includes/texts.php:104
 msgid "Name (optional)"
 msgstr ""
 
-#: includes/texts.php:95
+#: includes/texts.php:105
 msgid "Form: contact field"
 msgstr ""
 
-#: includes/texts.php:95
+#: includes/texts.php:105
 msgid "Your email or phone"
 msgstr ""
 
-#: includes/texts.php:95
+#: includes/texts.php:105
 msgid "Required - one of them is enough."
 msgstr ""
 
-#: includes/texts.php:96
+#: includes/texts.php:106
 msgid "I agree that the seller contacts me about this inquiry."
 msgstr ""
 
-#: includes/texts.php:96
+#: includes/texts.php:106
 msgid "Required checkbox - the contact is used only for this inquiry."
 msgstr ""
 
-#: includes/texts.php:97
+#: includes/texts.php:107
 msgid "Send inquiry"
 msgstr ""
 
-#: includes/texts.php:98
+#: includes/texts.php:108
 msgid "Your inquiry has been sent. The seller will contact you soon."
 msgstr ""
 
-#: includes/texts.php:99
+#: includes/texts.php:109
 msgid "Wrong contact"
 msgstr ""
 
-#: includes/texts.php:99
+#: includes/texts.php:109
 msgid "Enter a valid email address or phone number."
 msgstr ""
 
-#: includes/texts.php:100
+#: includes/texts.php:110
 msgid "Header button"
 msgstr ""
 
-#: includes/texts.php:100
+#: includes/texts.php:110
 msgid "Message the seller"
 msgstr ""
 
-#: includes/texts.php:100
+#: includes/texts.php:110
 msgid "Button in the chat header and under answers."
 msgstr ""
 
-#: includes/texts.php:101
+#: includes/texts.php:111
 msgid "Message: first line"
 msgstr ""
 
-#: includes/texts.php:101
+#: includes/texts.php:111
 msgid "Hello, I am writing from your website."
 msgstr ""
 
-#: includes/texts.php:101
+#: includes/texts.php:111
 msgid "Start of the message that opens in WhatsApp / Viber."
 msgstr ""
 
-#: includes/texts.php:102
+#: includes/texts.php:112
 msgid "Message: question label"
 msgstr ""
 
-#: includes/texts.php:102
+#: includes/texts.php:112
 msgid "My question:"
 msgstr ""
 
-#: includes/texts.php:102
+#: includes/texts.php:112
 msgid "Followed by the customer's last question in the chat."
 msgstr ""
 
-#: includes/texts.php:103
+#: includes/texts.php:113
 msgid "Message: page label"
 msgstr ""
 
-#: includes/texts.php:103
+#: includes/texts.php:113
 msgid "Page:"
 msgstr ""
 
-#: includes/texts.php:103
+#: includes/texts.php:113
 msgid "Followed by the link of the page the customer is on."
 msgstr ""
 
-#: includes/texts.php:104
+#: includes/texts.php:114
 msgid "Viber: copied"
 msgstr ""
 
-#: includes/texts.php:104
+#: includes/texts.php:114
 msgid "The message is copied - paste it in Viber if it is not filled in."
 msgstr ""
 
-#: includes/texts.php:104
+#: includes/texts.php:114
 msgid "Viber does not fill the text on every device - the message is copied for the customer."
 msgstr ""
 
-#: includes/texts.php:105
+#: includes/texts.php:115
 msgid "Order status: first line"
 msgstr ""
 
-#: includes/texts.php:105
+#: includes/texts.php:115
 msgid "Enter the order number and the email you used for the order."
 msgstr ""
 
-#: includes/texts.php:106
+#: includes/texts.php:116
 msgid "Order status: number field"
 msgstr ""
 
-#: includes/texts.php:106
+#: includes/texts.php:116
 msgid "Order number"
 msgstr ""
 
-#: includes/texts.php:107
+#: includes/texts.php:117
 msgid "Order status: email field"
 msgstr ""
 
-#: includes/texts.php:107
+#: includes/texts.php:117
 msgid "Email used for the order"
 msgstr ""
 
-#: includes/texts.php:108
+#: includes/texts.php:118
 msgid "Order status: button"
 msgstr ""
 
-#: includes/texts.php:108
+#: includes/texts.php:118
 msgid "Check status"
 msgstr ""
 
-#: includes/texts.php:110
+#: includes/texts.php:120
 msgid "Order status: answer"
 msgstr ""
 
 #. translators: 1: order number, 2: order status from WooCommerce
-#: includes/texts.php:112
+#: includes/texts.php:122
 #, php-format
 msgid "Status of order %1$s: %2$s"
 msgstr ""
 
 #. translators: help text that explains the placeholders; keep "%1$s" and "%2$s" literally
-#: includes/texts.php:114
+#: includes/texts.php:124
 #, php-format
 msgid "%1$s = order number, %2$s = status from WooCommerce. Nothing else about the order is shown."
 msgstr ""
 
-#: includes/texts.php:117
+#: includes/texts.php:127
 msgid "Order status: not found"
 msgstr ""
 
-#: includes/texts.php:117
+#: includes/texts.php:127
 msgid "We could not find an order with that number and email. Please check both."
 msgstr ""
 
-#: includes/texts.php:117
+#: includes/texts.php:127
 msgid "The same message for a wrong number, a wrong email or no order - nothing reveals that an order exists."
 msgstr ""
 
-#: includes/texts.php:119
+#: includes/texts.php:129
 msgid "\"Ask the assistant\" row"
 msgstr ""
 
-#: includes/texts.php:120
+#: includes/texts.php:130
 msgid "Ask the assistant"
 msgstr ""
 
-#: includes/texts.php:121
+#: includes/texts.php:131
 msgid "Under the site's search field while the visitor types (\"Suggest\" mode), followed by what they typed."
 msgstr ""
 
-#: includes/texts.php:125
+#: includes/texts.php:135
 msgid "Link to the regular search"
 msgstr ""
 
-#: includes/texts.php:126
+#: includes/texts.php:136
 msgid "Show regular search results"
 msgstr ""
 
-#: includes/texts.php:127
+#: includes/texts.php:137
 msgid "In the chat opened from the search (\"Replace\" mode) - for exact names or product codes."
+msgstr ""
+
+#: includes/texts.php:166
+msgid "Show the author (GSM Vortex · GSM Solutions)"
+msgstr ""
+
+#: includes/texts.php:167
+msgid "\"Powered by GSM Vortex\" - turns to the author on mouse over"
+msgstr ""
+
+#: includes/texts.php:168
+msgid "Hide"
 msgstr ""
 
 #: includes/translate-ui.php:169

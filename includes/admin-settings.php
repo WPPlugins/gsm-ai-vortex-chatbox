@@ -128,6 +128,8 @@ function gsmVtxRegisterSettings(){
 	register_setting('gsmVtxSettingsGroup', 'gsmVtxChatSounds', ['default' => '1', 'sanitize_callback' => function($v) { return $v ? '1' : '0'; }]); // 2.91, on by default since 2.95
 	register_setting('gsmVtxSettingsGroup', 'gsmVtxNudgeCount', ['default' => 0, 'sanitize_callback' => function($v) { return min(99, max(0, intval($v))); }]); // 2.95
 	register_setting('gsmVtxSettingsGroup', 'gsmVtxShowAiBadge', ['default' => '1', 'sanitize_callback' => function($v) { return $v ? '1' : '0'; }]); // 2.81
+	# 3.1.66: credit line under the chat - drawn by the GSM Vortex service (edge chat-box.js), the plugin only passes the choice
+	register_setting('gsmVtxSettingsGroup', 'gsmVtxCredit', ['default' => 'author', 'sanitize_callback' => 'gsmVtxSanitizeCredit']);
 	# 3.1.47: chat position ("Chat position" cockpit) - corner, offsets 0-200 px, layer of the closed chat
 	register_setting('gsmVtxSettingsGroup', 'gsmVtxChatCorner', ['default' => 'br', 'sanitize_callback' => 'gsmVtxSanitizeCorner']);
 	register_setting('gsmVtxSettingsGroup', 'gsmVtxChatCornerAlt', ['default' => '', 'sanitize_callback' => 'gsmVtxSanitizeCornerAlt']); // 3.1.63

@@ -1,0 +1,219 @@
+GSM AI Vortex Chatbox - older versions
+
+The last versions are in readme.txt (Changelog).
+
+= 3.1.55 =
+* Fix: activation creates every database table of the plugin, also before the site is connected to a GSM Vortex account.
+* Sites without WooCommerce: the chat searches custom post types (also those without a REST route) and, when the Media route is selected, media files (PDF, images) by title, caption, alt text and file name; category pages show their newest posts first.
+* A fresh install selects only content routes (posts, pages, custom post types; products with WooCommerce).
+* Relevanssi: one button installs, activates and sets it up and builds the search index with a progress bar; on a multisite network a site admin sees what to ask the network administrator for.
+* Texts of the chat window can be translated with WPML / Polylang and follow the page language by default.
+
+= 3.1.54 =
+* Fix: the chat no longer hides when the saved copy of the plan expires - the plugin asks the GSM Vortex hub directly.
+
+= 3.1.53 =
+* Orders list: GSM assisted / added to cart / sold links with counts next to the order status links; the GSM Vortex column name opens the assisted orders.
+* Setup wizard: choose the place of GSM Vortex in the admin menu (high, medium or low).
+* Admin menu: the GSM Vortex logo turns slowly (stops when the system asks for reduced motion).
+
+= 3.1.52 =
+* Orders list: filter orders by GSM Vortex help - helped by the chat, added to cart in the chat, or sold via chat.
+* Waiting list: colored numbers in the menu (waiting / email sent / expired), expired entries kept as missed chances, tabs by status, Send again, bulk delete.
+* Waiting list: "back in stock" row with Send to all waiting; products with waiting customers are marked in the Products list.
+* Waiting list: preview the customer's email before sending.
+
+= 3.1.51 =
+* Security: hourly limits of the WhatsApp / Viber click counter and the order status check are per IP address (plus a site-wide cap for clicks).
+
+= 3.1.50 =
+* Admin console shows only GSM Vortex messages (not notices or offers of other plugins).
+* GSM Vortex pages show only GSM Vortex notices; notices of other plugins stay on the other admin pages.
+
+= 3.1.49 =
+* Admin menu: "Under the Dashboard" (when chosen in the Theme panel) now always sits right under the Dashboard.
+
+= 3.1.48 =
+* Admin pages: animations run on the graphics card - much lower CPU use, same look.
+
+= 3.1.47 =
+* New: Chat position - choose the corner (also top left / top right), move the chat button up to 200 px from the edge and set its layer (z-index), on a radar-style screen with live preview.
+
+= 3.1.46 =
+* Statistics: clearer tile icons on dark admin themes.
+* Compatibility: page optimizers (WP Rocket, LiteSpeed Cache, Autoptimize, SiteGround Optimizer, Cloudflare Rocket Loader) no longer delay the chat loader.
+
+= 3.1.45 =
+* Fix: PHP deprecation notice on the Statistics page before the first conversation.
+
+= 3.1.44 =
+* Security hardening: all output escaped, all database queries prepared, password protected products are never shown in the chat's product window.
+* Fix: special characters (dashes, quotes) in the product window description were shown as codes.
+
+= 3.1.43 =
+* Serbian translation: consistent wording in the WhatsApp / Viber statistics.
+
+= 3.1.42 =
+* Statistics: separate tiles for WhatsApp and Viber - how many times customers opened them from the chat; View Chat shows it per conversation.
+
+= 3.1.41 =
+* Translations of inquiry messages are kept for good with the inquiry (no new AI call later).
+* Languages panel: "Languages you can read as admin".
+
+= 3.1.40 =
+* Statistics: conversations are shown in the language they were written in; the "Translate into" button translates them when you want.
+* Inquiry emails: the customer's message always as written, with a translation under it only for languages you do not read. New in the Languages panel: "Languages you read".
+
+= 3.1.39 =
+* Faster recovery: when the AI model does not answer in time or is busy, a backup model answers instead of an error.
+* Statistics shows how long each answer took; Connection Settings shows the answer speed of each model on your site and suggests a faster one.
+* Vertex AI: the model list no longer hides models your project can use.
+
+= 3.1.38 =
+* Cleaner package (no leftover backup file).
+
+= 3.1.37 =
+* Security: only administrators can delete all statistics; stricter checks of saved settings and AI keys.
+
+= 3.1.36 =
+* All language settings in one "Languages" panel in the top right corner.
+* Statistics in your language: conversations in another language are marked with a flag and translated for you (once), with "Show original".
+* Inquiry emails in another language arrive translated, with the original message.
+
+= 3.1.35 =
+* New "Languages" settings: the languages of your site and the languages the chat speaks with customers (up to 5, in your order). The chat answers only in these - in the closest one to the customer's language, otherwise in English when it is on the list.
+
+= 3.1.34 =
+* Multilingual sites: the chat searches, links and answers in the language of the page the customer is on, and the chat texts can be translated with your translation plugin's string translation (WPML, Polylang and others that support the common multilingual API).
+
+= 3.1.33 =
+* Serbian translations for the new setup wizard texts.
+
+= 3.1.32 =
+* Statistics and all plugin screens scroll smoothly in Chrome while the animations keep running; effects out of view pause.
+
+= 3.1.30 =
+* Setup wizard: the assistant's first greeting is written in the language you chose for the plugin.
+* Google setup: when a Google service account reaches Google's limit of keys, the oldest keys are removed - never the one your site uses.
+
+= 3.1.29 =
+* Setup wizard: the model that passed the test is saved together with the new Google key.
+* FAQ count in the admin menu is always visible.
+
+= 3.1.28 =
+* Setup wizard: when the chosen model is not available in your Google project, the next model is tried at once.
+* While Google switches on a new key: waiting time, progress, a "Check now" button and a ship log that shows each step.
+
+= 3.1.27 =
+* Report emails: products recommended by the chat and conversations that ended in an order; sales sections first.
+
+= 3.1.26 =
+* Dates on the Statistics page and in the CSV / PDF exports are shown in the plugin language.
+
+= 3.1.25 =
+* Statistics: mini charts drawn sharply at any tile size.
+
+= 3.1.24 =
+* Statistics chart: sales on top, activity below; every line has an on / off switch in the legend, remembered and used by the CSV and PDF exports.
+
+= 3.1.21 =
+* When the chat keeps failing, the recommendation is the newer model of the same family; on Google Vertex AI with its region when it is offered only in another one.
+
+= 3.1.20 =
+* Google Vertex AI: when the chat keeps failing, only models offered in your region are recommended, and a model that failed the switch test is not offered again for a week.
+
+= 3.1.16 =
+* Statistics chart: zoom in and out, hours when zoomed to a few days, drag or slide to scroll. PDF: chart legend fixed.
+
+= 3.1.15 =
+* CSV and PDF exports include the new sales numbers: summary with the change against the previous period, numbers per day, products sold via the chat and best sellers, products recommended per conversation.
+
+= 3.1.10 =
+* Statistics: radar-style chart (the sweep refreshes the trace, which fades until the next pass).
+
+= 3.1.9 =
+* Statistics: the chart also shows the products the assistant recommended and the AI orders per day, with smoother, livelier lines.
+
+= 3.1.8 =
+* Statistics: "live" look - a scanning beam over the chart and a running pulse in the mini charts (off when the system asks for less motion).
+
+= 3.1.7 =
+* Statistics: compact animated tiles with mini charts and the change against the previous period, a slim conversation strip, the lists in one card with tabs, an animated main chart.
+
+= 3.1.6 =
+* Statistics: AI revenue first, clearer sales numbers (revenue, sold via chat, conversion, add to cart), the period filter on top and the search in the conversation list, a cleaner chart; technical details closed at the bottom.
+
+= 3.1.5 =
+* "Sold via chat" also counts the products the chat showed in the conversation and the customer then ordered, not only the ones added with the chat buttons (earlier orders included).
+* Statistics on one page: sales first, then the conversations.
+* The admin menu place can be chosen in Theme > Menu place (bottom by default).
+
+= 3.1.4 =
+* Setup wizard: the automatic Google setup is offered only when the GSM Vortex service has it available for your account; otherwise the wizard goes straight to the guided key entry.
+
+= 3.1.3 =
+* Admin scripts and styles are loaded as files (WordPress enqueue), notices show only on the plugin screens, the Dashboard and the Plugins list, and the menu item sits after the WordPress items.
+
+= 3.1.2 =
+* Google Vertex AI: models that Google keeps only for older projects are no longer hidden, and the model your chat already uses is never flagged.
+
+= 3.1.1 =
+* Google Vertex AI: the model list shows only the models offered in your chosen region and updates when you change the region.
+
+= 3.1 =
+* The AI model list is kept up to date by the GSM Vortex service: new models appear without a plugin update, and when a model your chat uses is discontinued, the chat switches to the recommended one by itself and keeps answering.
+* Connection Settings show which models your AI account can use.
+* The step-by-step guides for getting an AI key are kept up to date by the GSM Vortex service.
+* When your AI model keeps failing, a notice recommends another one; it is tested before the chat switches to it.
+
+= 3.0.1 =
+* Setup wizard: a new Google key replaces the working one only after it passes the connection test, and the wizard waits while Google switches it on.
+* Setup wizard starts with your GSM Vortex account and goes straight on to the AI platform after connecting.
+* Setup wizard: the Google project your chat already uses is offered first.
+* Test messages follow the plugin language; long error messages wrap.
+
+= 3.0 =
+* Setup wizard: connect Google Vertex AI or Google Gemini API with one click on "Connect Google account" - the project, API and key are set up for you in your own Google account.
+* Setup wizard: OpenAI and Claude keys are recognized and tested as soon as you paste them, with a clear next step when credit is missing or the key is wrong.
+* At the end of the setup your assistant writes its first message.
+
+= 2.99.2 =
+* The open chat shows a small "AI Assistant" tag, so visitors always know they are talking to an AI assistant.
+
+= 2.99.1 =
+* The sound button in the chat is translated and its text can be changed (Settings > UI > Button tooltips).
+* The settings search finds the chat sound settings.
+
+= 2.99 =
+* New GSM Vortex logo in the plugin and the chat.
+
+= 2.98.1 =
+* The plugin admin is in English by default; choose your language with the language picker in the header.
+* Tidier header: buttons in one row, language and counters top right.
+
+= 2.98 =
+* Built-in protection: the GSM Vortex service limits AI calls per visitor and per site, so bots cannot spend your AI credit. Nothing to set up.
+* A few days before the free trial ends you get one email with what the chat did for your shop (sent from your site, the numbers never leave it).
+
+= 2.97 =
+* User access: people who are not administrators can view and export Statistics, but only administrators can delete conversations.
+
+= 2.96 =
+* Code review for WordPress.org: stricter escaping and sanitizing, new text domain (gsm-ai-vortex-chatbox).
+* Settings page no longer loads a stylesheet from an external CDN.
+
+= 2.95 =
+* User access: choose which roles or single users may open each GSM Vortex page (default: administrators only).
+* Chat sounds on by default, a soft knock when the minimized chat shakes and quiet clicks while the AI is thinking; new setting for how many times the chat shakes.
+* Waiting list page in the GSM Vortex look.
+
+= 2.94 =
+* The manual moved to the GSM Vortex website - always up to date, with links back to your settings.
+
+= 2.93 =
+* All AI work runs in the GSM Vortex service; the chat script and look are served from the GSM Vortex edge.
+* Faster, smarter product search in any language; FAQ check and suggestions through the service.
+* New animated settings tabs.
+
+= 2.92 =
+* First public release.

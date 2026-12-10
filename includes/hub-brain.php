@@ -113,6 +113,8 @@ function gsmVtxBrainTerms($message, $prevMessages, $pageName, $prevTerm = '') {
 		'site_lang' => gsmVtxShopLanguageName(), // 3.1.35: the language the products are written in (owner's setting / page language)
 		'vocabulary' => gsmVtxSearchVocabulary(),
 		'prev_term' => gsmVtxSafetyMaskPersonal((string)$prevTerm),
+		# 3.1.67: "by topic" data sources (name + description) - the brain answers with the ids that fit the question
+		'sources' => gsmVtxDataSourcesForBrain(),
 		'locale' => get_locale(),
 		'currency' => [
 			'code' => function_exists('get_woocommerce_currency') ? get_woocommerce_currency() : '',

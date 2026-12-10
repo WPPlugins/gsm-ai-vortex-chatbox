@@ -2181,3 +2181,22 @@ details.gsm-vtx-blocked-card[open] > summary .gsm-vtx-section-title::after { con
 @media (prefers-reduced-motion: reduce) {
 	.gsm-vtx-space .gsm-vtx-art .gsm-vtx-l { animation: none !important; opacity: 1; }
 }
+
+/* ---------- Custom data sources (3.1.67) ---------- */
+.gsm-vtx-space .gsm-vtx-ds-row { margin: 0 0 14px; padding: 12px 14px 4px; border: 1px solid rgb(var(--vx-a1) / .25); border-radius: 8px; min-width: 0; }
+.gsm-vtx-space .gsm-vtx-ds-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.gsm-vtx-space .gsm-vtx-ds-remove { margin-left: auto; }
+.gsm-vtx-space .gsm-vtx-ds-result { margin: 0 0 10px; padding: 8px 10px; border-left: 3px solid rgb(var(--vx-a1) / .6); background: rgb(var(--vx-a1) / .06); }
+.gsm-vtx-space .gsm-vtx-ds-result.is-ok { border-left-color: #2ea44f; }
+.gsm-vtx-space .gsm-vtx-ds-result.is-bad { border-left-color: #d63638; }
+.gsm-vtx-space .gsm-vtx-ds-msg { margin: 0 0 6px; }
+.gsm-vtx-space .gsm-vtx-ds-preview { max-height: 180px; margin: 0; overflow: auto; font-size: 11px; white-space: pre-wrap; word-break: break-word; }
+
+/* ---------- Report a problem (3.1.67) ---------- */
+.gsm-vtx-space .gsm-vtx-support-what { margin: 8px 0 12px; }
+.gsm-vtx-space .gsm-vtx-support-what table { margin-top: 6px; font-size: 12px; }
+.gsm-vtx-space .gsm-vtx-support-what th { width: 200px; font-weight: 600; }
+.gsm-vtx-space .gsm-vtx-support-what td { word-break: break-word; }
+.gsm-vtx-space .gsm-vtx-support-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.gsm-vtx-space .gsm-vtx-support-msg.is-ok { color: #2ea44f; }
+.gsm-vtx-space .gsm-vtx-support-msg.is-bad { color: #d63638; }

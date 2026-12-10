@@ -135,6 +135,8 @@ function gsmVtxSettingsTabContext($s) {
 				<?php endforeach; ?>
 			</select>
 		<?php gsmVtxCardEnd(); ?>
+
+		<?php gsmVtxDataSourcesCard(); // 3.1.67: the site's own REST routes as chat data (includes/data-sources.php) ?>
 	</div>
 	<?php
 }
@@ -191,6 +193,14 @@ function gsmVtxSettingsTabUi($s) {
 					<?php gsmVtxField('gsmVtxWelcomeMsg', __('Welcome message', 'gsm-ai-vortex-chatbox'), ['value' => get_option('gsmVtxWelcomeMsg', 'Hello!')]); ?>
 					<?php gsmVtxField('gsmVtxSuggestions', __('Suggested questions (one per line, up to 4)', 'gsm-ai-vortex-chatbox'), ['type' => 'textarea', 'id' => 'gsmVtxSuggestions', 'class' => 'large-text gsm-vtx-suggestions', 'value' => get_option('gsmVtxSuggestions', ''), 'attrs' => ['spellcheck' => 'false'], 'placeholder' => __("e.g. Which boxing gloves do you recommend?\nDo you deliver to my city?", 'gsm-ai-vortex-chatbox'), 'help' => __('Shown as buttons under the welcome message - one click sends the question. Leave empty to hide.', 'gsm-ai-vortex-chatbox')]); ?>
 					<?php gsmVtxField('gsmVtxInputPlaceholder', __('Text in the empty message field (placeholder)', 'gsm-ai-vortex-chatbox'), ['value' => get_option('gsmVtxInputPlaceholder', ''), 'placeholder' => __('e.g. Write your question...', 'gsm-ai-vortex-chatbox')]); ?>
+				<?php gsmVtxCardEnd(); ?>
+
+				<?php # 3.1.66 (author 2026-12-09): information line + credit, both under the message field ?>
+				<?php gsmVtxCardStart(__('Under the chat', 'gsm-ai-vortex-chatbox'), __('The small lines under the message field: a note that your site\'s prices and terms apply, and the GSM Vortex credit.', 'gsm-ai-vortex-chatbox'), ['id' => 'gsm-vtx-card-under', 'search' => 'informativni odgovori napomena odgovornost potpis autor powered by credit disclaimer information note liability terms footer']); ?>
+					<?php foreach (gsmVtxTexts() as $textOption => $text): if (($text['feature'] ?? '') !== 'under') continue; ?>
+						<?php gsmVtxField($textOption, $text['label'], ['id' => $textOption, 'value' => get_option($textOption, ''), 'default' => '', 'placeholder' => gsmVtxEnglishTextDefaults()[$textOption] ?? '', 'help' => $text['help']]); ?>
+					<?php endforeach; ?>
+					<?php gsmVtxField('gsmVtxCredit', __('Credit line', 'gsm-ai-vortex-chatbox'), ['type' => 'select', 'id' => 'gsmVtxCredit', 'value' => gsmVtxCredit(), 'options' => gsmVtxCreditChoices(), 'default' => 'author', 'help' => __('A small link to GSM Vortex under the chat (nofollow). Thank you for keeping it - it helps other shops find us.', 'gsm-ai-vortex-chatbox')]); ?>
 				<?php gsmVtxCardEnd(); ?>
 
 				<?php gsmVtxCardStart(__('Add to cart', 'gsm-ai-vortex-chatbox'), __('The button under products in the answers and its text after adding.', 'gsm-ai-vortex-chatbox'), ['woo' => true, 'id' => 'gsm-vtx-card-atc', 'search' => 'korpa dodaj dugme cart add button']); ?>
@@ -497,6 +507,7 @@ function gsmVtxSettingsTabSystem() {
 		<h3 class="gsm-vtx-section-title"><?php esc_html_e('System', 'gsm-ai-vortex-chatbox'); ?></h3>
 		<?php gsmVtxServerStatusCard(); /* 3.1.57 */ ?>
 		<?php gsmVtxTransferCard(); /* 3.1.61 */ ?>
+		<?php gsmVtxSupportCard(); /* 3.1.67 */ ?>
 		<?php gsmVtxCardStart(__('Menu and cache', 'gsm-ai-vortex-chatbox'), __('Where GSM Vortex sits in the WordPress menu (for all users) and the saved AI answers.', 'gsm-ai-vortex-chatbox'), ['id' => 'gsm-vtx-card-menu-cache', 'search' => 'meni mesto keš kes cache menu place clear']); ?>
 			<?php if (current_user_can('manage_options')): ?>
 				<div class="gsm-vtx-field">
